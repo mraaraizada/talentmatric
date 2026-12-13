@@ -1,3 +1,11 @@
 # Sample 02 · Engineer, Texas
 
-This sample stopped at the dependency check before making a provider call. Once the backend can reach the providers, run `python -m scripts.run_sample 02`. Answer the generated question with a specific engineering discipline and any other details the agent requests. Confirm that the resumed run keeps its original thread ID and both reports contain the questions and answers.
+Live run, thread `ef2f9bad-5ae6-4a16-b723-ddd718fe73ff`, completed `2026-12-13`.
+
+The ambiguous request `Engineer, Texas` paused for clarification via a real LangGraph `interrupt()` before any search plan existed. Answer given: *"Software Engineer, based in Austin, Texas"*. The run resumed on the same thread with `Command(resume=...)` — no new run was created — proceeded through plan approval, Adzuna retrieval, and batch assessment, and reached `status: completed` with full coverage.
+
+- Retrieved: 150, unique valid: 150, assessed: 150 (100% coverage).
+- Verified relevant: 93, salary disclosure 29%, 38 postings with verified skills.
+- `clarification` in `report.json` records the real question and answer.
+
+`report.json` and `report.md` in this folder are the unedited exports from that live run.

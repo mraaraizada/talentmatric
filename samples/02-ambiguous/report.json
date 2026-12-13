@@ -1,0 +1,4269 @@
+{
+  "schema_version": "1.0",
+  "thread_id": "ef2f9bad-5ae6-4a16-b723-ddd718fe73ff",
+  "generated_at": "2026-12-13T19:50:54.142588Z",
+  "as_of": "2026-12-13",
+  "status": "completed",
+  "source": "Adzuna",
+  "source_url": "https://www.adzuna.co.uk/",
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "preferences": ""
+  },
+  "executive_summary": "The market analysis for engineering roles within Texas demonstrates a competitive environment characterized by active employer engagement. Numerous unique organizations are currently seeking engineering talent across the region, reflecting steady ongoing demand for technical professionals.",
+  "demand": {
+    "retrieved": 150,
+    "unique_valid": 150,
+    "assessed": 150,
+    "relevant": 93,
+    "posted_in_last_7_days": 93,
+    "posted_in_last_30_days": 93,
+    "by_week": [
+      {
+        "name": "2026-12-07",
+        "count": 93,
+        "evidence_ids": [
+          "adzuna:us:6002285511",
+          "adzuna:us:6002289368",
+          "adzuna:us:6002289403",
+          "adzuna:us:6002350218",
+          "adzuna:us:6002442083",
+          "adzuna:us:6002442338",
+          "adzuna:us:6002442420",
+          "adzuna:us:6002443309",
+          "adzuna:us:6002497719",
+          "adzuna:us:6002542882",
+          "adzuna:us:6002637874",
+          "adzuna:us:6002709028",
+          "adzuna:us:6002709254",
+          "adzuna:us:6002718407",
+          "adzuna:us:6002718465",
+          "adzuna:us:6002718582",
+          "adzuna:us:6002718616",
+          "adzuna:us:6002718685",
+          "adzuna:us:6000646528",
+          "adzuna:us:6000673483",
+          "adzuna:us:6000887414",
+          "adzuna:us:6000935031",
+          "adzuna:us:6000949844",
+          "adzuna:us:6000955552",
+          "adzuna:us:6000995570",
+          "adzuna:us:6001012042",
+          "adzuna:us:6001092841",
+          "adzuna:us:6001140569",
+          "adzuna:us:6001190820",
+          "adzuna:us:6001194900",
+          "adzuna:us:6001209512",
+          "adzuna:us:6001300615",
+          "adzuna:us:6001303317",
+          "adzuna:us:6001338468",
+          "adzuna:us:6001359358",
+          "adzuna:us:6001423456",
+          "adzuna:us:6001430944",
+          "adzuna:us:6001430962",
+          "adzuna:us:6001433224",
+          "adzuna:us:6001439415",
+          "adzuna:us:6001443450",
+          "adzuna:us:6001443778",
+          "adzuna:us:6001449624",
+          "adzuna:us:6001449679",
+          "adzuna:us:6001449695",
+          "adzuna:us:6001449718",
+          "adzuna:us:6001449943",
+          "adzuna:us:6001449944",
+          "adzuna:us:6002043567",
+          "adzuna:us:5999249778",
+          "adzuna:us:5999249844",
+          "adzuna:us:5999249878",
+          "adzuna:us:5999249902",
+          "adzuna:us:5999277402",
+          "adzuna:us:5999301325",
+          "adzuna:us:5999304862",
+          "adzuna:us:5999307225",
+          "adzuna:us:5999404495",
+          "adzuna:us:5999502062",
+          "adzuna:us:5999513856",
+          "adzuna:us:5999562186",
+          "adzuna:us:5999600918",
+          "adzuna:us:5999796657",
+          "adzuna:us:5999904180",
+          "adzuna:us:5999905957",
+          "adzuna:us:5999906028",
+          "adzuna:us:5999906379",
+          "adzuna:us:5999906400",
+          "adzuna:us:5999906419",
+          "adzuna:us:5999907917",
+          "adzuna:us:5999908051",
+          "adzuna:us:5999915980",
+          "adzuna:us:5999916860",
+          "adzuna:us:5999925945",
+          "adzuna:us:5999928531",
+          "adzuna:us:5999928559",
+          "adzuna:us:5999928568",
+          "adzuna:us:5999928581",
+          "adzuna:us:5999928600",
+          "adzuna:us:5999928631",
+          "adzuna:us:5999928650",
+          "adzuna:us:5999928693",
+          "adzuna:us:5999928716",
+          "adzuna:us:5999928718",
+          "adzuna:us:5999928832",
+          "adzuna:us:6000301951",
+          "adzuna:us:6000390895",
+          "adzuna:us:6000390924",
+          "adzuna:us:6000450672",
+          "adzuna:us:6000452337",
+          "adzuna:us:6000584599",
+          "adzuna:us:6000585309",
+          "adzuna:us:6000602897"
+        ]
+      }
+    ],
+    "employers": [
+      {
+        "name": "Oracle",
+        "count": 27,
+        "evidence_ids": [
+          "adzuna:us:6002718407",
+          "adzuna:us:6002718465",
+          "adzuna:us:6002718582",
+          "adzuna:us:6002718616",
+          "adzuna:us:6002718685",
+          "adzuna:us:6000949844",
+          "adzuna:us:6001012042",
+          "adzuna:us:6001140569",
+          "adzuna:us:6001338468",
+          "adzuna:us:6001359358",
+          "adzuna:us:6001449624",
+          "adzuna:us:6001449679",
+          "adzuna:us:6001449695",
+          "adzuna:us:6001449718",
+          "adzuna:us:6001449943",
+          "adzuna:us:6001449944",
+          "adzuna:us:5999928531",
+          "adzuna:us:5999928559",
+          "adzuna:us:5999928568",
+          "adzuna:us:5999928581",
+          "adzuna:us:5999928600",
+          "adzuna:us:5999928631",
+          "adzuna:us:5999928650",
+          "adzuna:us:5999928693",
+          "adzuna:us:5999928716",
+          "adzuna:us:5999928718",
+          "adzuna:us:5999928832"
+        ]
+      },
+      {
+        "name": "Amazon",
+        "count": 5,
+        "evidence_ids": [
+          "adzuna:us:6002350218",
+          "adzuna:us:6000935031",
+          "adzuna:us:6001303317",
+          "adzuna:us:6001423456",
+          "adzuna:us:5999502062"
+        ]
+      },
+      {
+        "name": "Cisco",
+        "count": 5,
+        "evidence_ids": [
+          "adzuna:us:6001300615",
+          "adzuna:us:6001430944",
+          "adzuna:us:6001430962",
+          "adzuna:us:5999905957",
+          "adzuna:us:5999906028"
+        ]
+      },
+      {
+        "name": "Visa",
+        "count": 5,
+        "evidence_ids": [
+          "adzuna:us:6000995570",
+          "adzuna:us:5999249778",
+          "adzuna:us:5999249844",
+          "adzuna:us:5999249878",
+          "adzuna:us:5999249902"
+        ]
+      },
+      {
+        "name": "Deloitte",
+        "count": 4,
+        "evidence_ids": [
+          "adzuna:us:6002709028",
+          "adzuna:us:6002709254",
+          "adzuna:us:6001433224",
+          "adzuna:us:6000452337"
+        ]
+      },
+      {
+        "name": "Oracle Corporation",
+        "count": 4,
+        "evidence_ids": [
+          "adzuna:us:6002443309",
+          "adzuna:us:6002497719",
+          "adzuna:us:6000390895",
+          "adzuna:us:6000390924"
+        ]
+      },
+      {
+        "name": "NVIDIA",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:us:6002442083",
+          "adzuna:us:6002442420",
+          "adzuna:us:5999796657"
+        ]
+      },
+      {
+        "name": "Charles Schwab",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:5999907917",
+          "adzuna:us:5999908051"
+        ]
+      },
+      {
+        "name": "Cognizant",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:5999906379",
+          "adzuna:us:5999906400"
+        ]
+      },
+      {
+        "name": "AMD",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002442338"
+        ]
+      },
+      {
+        "name": "APPLIED MATERIALS",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999301325"
+        ]
+      },
+      {
+        "name": "Braze",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000673483"
+        ]
+      },
+      {
+        "name": "Capital One",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999904180"
+        ]
+      },
+      {
+        "name": "Care.com",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001194900"
+        ]
+      },
+      {
+        "name": "CesiumAstro",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999304862"
+        ]
+      },
+      {
+        "name": "Cloudera",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002289368"
+        ]
+      },
+      {
+        "name": "Coinbase",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999906419"
+        ]
+      },
+      {
+        "name": "CONFIDENTIAL",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002043567"
+        ]
+      },
+      {
+        "name": "Emerson",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999307225"
+        ]
+      },
+      {
+        "name": "Esper",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999600918"
+        ]
+      },
+      {
+        "name": "Evolent",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999915980"
+        ]
+      },
+      {
+        "name": "Fathom Management LLC",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000450672"
+        ]
+      },
+      {
+        "name": "Ford Motor Company",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999916860"
+        ]
+      },
+      {
+        "name": "Fortive",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002542882"
+        ]
+      },
+      {
+        "name": "Fortive Corporation",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001439415"
+        ]
+      },
+      {
+        "name": "Fresno Summit Advisors",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999562186"
+        ]
+      },
+      {
+        "name": "GoodLeap",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999404495"
+        ]
+      },
+      {
+        "name": "HP",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001209512"
+        ]
+      },
+      {
+        "name": "Humana",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001443450"
+        ]
+      },
+      {
+        "name": "IBM",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001443778"
+        ]
+      },
+      {
+        "name": "Ivanti",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000602897"
+        ]
+      },
+      {
+        "name": "Jeppesen ForeFlight Careers",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002289403"
+        ]
+      },
+      {
+        "name": "Maximus",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999925945"
+        ]
+      },
+      {
+        "name": "Merck",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999513856"
+        ]
+      },
+      {
+        "name": "Neuralink",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002285511"
+        ]
+      },
+      {
+        "name": "PEAK6",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000887414"
+        ]
+      },
+      {
+        "name": "Q2 Software",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001092841"
+        ]
+      },
+      {
+        "name": "QUANTUM TECHNOLOGIES LLC",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000301951"
+        ]
+      },
+      {
+        "name": "SoftPathTechnologies",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000585309"
+        ]
+      },
+      {
+        "name": "SPAR Information Systems LLC",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000584599"
+        ]
+      },
+      {
+        "name": "T1 Energy",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000646528"
+        ]
+      },
+      {
+        "name": "Vay",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002637874"
+        ]
+      },
+      {
+        "name": "Vectra",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000955552"
+        ]
+      },
+      {
+        "name": "Verisoul",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999277402"
+        ]
+      },
+      {
+        "name": "Workshop Studio",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001190820"
+        ]
+      }
+    ],
+    "unique_employers": 45,
+    "employer_known_count": 93,
+    "title_variations": [
+      {
+        "name": "Software Developer 2",
+        "count": 7,
+        "evidence_ids": [
+          "adzuna:us:6002497719",
+          "adzuna:us:6000949844",
+          "adzuna:us:6001338468",
+          "adzuna:us:6001359358",
+          "adzuna:us:5999928531",
+          "adzuna:us:5999928559",
+          "adzuna:us:5999928568"
+        ]
+      },
+      {
+        "name": "Principal Platform Software Engineer",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:us:6002718407",
+          "adzuna:us:6001449679",
+          "adzuna:us:6001449943"
+        ]
+      },
+      {
+        "name": "Senior Software Engineer, Core Infrastructure",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:us:6001140569",
+          "adzuna:us:6001449624",
+          "adzuna:us:6000390924"
+        ]
+      },
+      {
+        "name": "Software Developer 3",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:us:6001012042",
+          "adzuna:us:5999928581",
+          "adzuna:us:6000390895"
+        ]
+      },
+      {
+        "name": "Associate Software Engineer",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6002542882",
+          "adzuna:us:6001439415"
+        ]
+      },
+      {
+        "name": "Principal Core Infrastructure Engineer",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6002718465",
+          "adzuna:us:5999928693"
+        ]
+      },
+      {
+        "name": "Senior Platform Software Engineer",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6002443309",
+          "adzuna:us:6001449718"
+        ]
+      },
+      {
+        "name": "Software Engineering Technical Leader (Identity Engineering - SSO)",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6001300615",
+          "adzuna:us:5999905957"
+        ]
+      },
+      {
+        "name": "Sr. Manager, Software Engineering",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6001092841",
+          "adzuna:us:5999249902"
+        ]
+      },
+      {
+        "name": "Staff Software Engineer",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6000995570",
+          "adzuna:us:5999600918"
+        ]
+      },
+      {
+        "name": ".NET Developer/Tester - Clearance Required",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001433224"
+        ]
+      },
+      {
+        "name": ".Net/ Fullstack Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999907917"
+        ]
+      },
+      {
+        "name": "AI Site Reliability Engineer, AI.x",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999908051"
+        ]
+      },
+      {
+        "name": "Appian Architect - Software Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002709254"
+        ]
+      },
+      {
+        "name": "Associate Engineer, Software Engineering",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999925945"
+        ]
+      },
+      {
+        "name": "Automation Software Engineer (E2)",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999301325"
+        ]
+      },
+      {
+        "name": "Cleared Principal Site Reliability Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999928600"
+        ]
+      },
+      {
+        "name": "Cloud Platform Software Engineer - Global Connected Vehicle Platform",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999916860"
+        ]
+      },
+      {
+        "name": "Director, Platform Software Engineering",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999928832"
+        ]
+      },
+      {
+        "name": "Director, Software Engineering",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999915980"
+        ]
+      },
+      {
+        "name": "Edge & Enterprise System Solution Software Architect",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002442338"
+        ]
+      },
+      {
+        "name": "Firmware Architect",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999928650"
+        ]
+      },
+      {
+        "name": "Frontend Web Developer (React)",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000585309"
+        ]
+      },
+      {
+        "name": "Full-Stack Web Developer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000602897"
+        ]
+      },
+      {
+        "name": "Fusion Internship Program",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999906379"
+        ]
+      },
+      {
+        "name": "Gen AI Lead",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999906400"
+        ]
+      },
+      {
+        "name": "GPS HST Software Engineer III",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000452337"
+        ]
+      },
+      {
+        "name": "Intern Conversion - Application Software Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002718616"
+        ]
+      },
+      {
+        "name": "Intern Conversion - Platform Software Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002718582"
+        ]
+      },
+      {
+        "name": "Java Developer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002043567"
+        ]
+      },
+      {
+        "name": "Lead Principal Application Software Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001449944"
+        ]
+      },
+      {
+        "name": "Manager, Software Engineering",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002289403"
+        ]
+      },
+      {
+        "name": "Mobile Developer - Manager - Project, Lead Software Engineer II",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002709028"
+        ]
+      },
+      {
+        "name": "Principal Application Software Engineer (IC4) - Clinical AI Product, Oracle Health",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002718685"
+        ]
+      },
+      {
+        "name": "Principal Application Software Engineer- Oracle Health",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001449695"
+        ]
+      },
+      {
+        "name": "Principal Core Infrastructure Engineer, GPU Data Plane",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999928631"
+        ]
+      },
+      {
+        "name": "Principal Data Systems Software Engineer - Graal Platform",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999928716"
+        ]
+      },
+      {
+        "name": "Principal Java Full Stack Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000301951"
+        ]
+      },
+      {
+        "name": "Principal Manager, NA & EU Product Engineering",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999513856"
+        ]
+      },
+      {
+        "name": "Principal Software Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001194900"
+        ]
+      },
+      {
+        "name": "Product Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999562186"
+        ]
+      },
+      {
+        "name": "Quality Assurance Engineer III - AMZ15713.17",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999502062"
+        ]
+      },
+      {
+        "name": "Senior Audio Software Development Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001209512"
+        ]
+      },
+      {
+        "name": "Senior Backend Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002637874"
+        ]
+      },
+      {
+        "name": "Senior Compiler Engineer – GPU Compute",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002442083"
+        ]
+      },
+      {
+        "name": "Senior Data Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999928718"
+        ]
+      },
+      {
+        "name": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999904180"
+        ]
+      },
+      {
+        "name": "Senior Full Stack Engineer - NBA",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001443450"
+        ]
+      },
+      {
+        "name": "Senior Software Engineer (.NET C# and SQL)",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000450672"
+        ]
+      },
+      {
+        "name": "Senior Software Engineer - Confluent, Product Security Access Management",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001443778"
+        ]
+      },
+      {
+        "name": "Senior Software Engineer I, Product Partnerships",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000673483"
+        ]
+      },
+      {
+        "name": "Senior Software Engineer, AI Compute Scheduling",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002442420"
+        ]
+      },
+      {
+        "name": "Senior Software Engineer, Documents",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999404495"
+        ]
+      },
+      {
+        "name": "Senior Software Engineer-Full Stack",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002289368"
+        ]
+      },
+      {
+        "name": "Senior Staff DevOps Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999304862"
+        ]
+      },
+      {
+        "name": "Software Development Engineer II, Amazon Flex, Last Mile - UTX",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002350218"
+        ]
+      },
+      {
+        "name": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001303317"
+        ]
+      },
+      {
+        "name": "Software Development Engineer, Workshop Studio",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001190820"
+        ]
+      },
+      {
+        "name": "Software Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999307225"
+        ]
+      },
+      {
+        "name": "Software Engineer - Agentic Platform",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000887414"
+        ]
+      },
+      {
+        "name": "Software Engineer - SDET",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999249844"
+        ]
+      },
+      {
+        "name": "Software Engineer - Sr. Consultant level",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999249878"
+        ]
+      },
+      {
+        "name": "Software Engineer Full Stack / Backend I (Full Time) - United States",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999906028"
+        ]
+      },
+      {
+        "name": "Software Engineer, Infrastructure",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6002285511"
+        ]
+      },
+      {
+        "name": "Software Engineer, Native iOS and Android",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999277402"
+        ]
+      },
+      {
+        "name": "Software Engineering Technical Leader (Remote), Splunk Unified Dashboard",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001430962"
+        ]
+      },
+      {
+        "name": "Software Verification Engineer - Networking",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999796657"
+        ]
+      },
+      {
+        "name": "Sr. Software Dev Engineer, Amazon Leo Customer Terminal Software",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001423456"
+        ]
+      },
+      {
+        "name": "Sr. Software Development Engineer, Agentic AI",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000935031"
+        ]
+      },
+      {
+        "name": "Sr. Software Engineer",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001430944"
+        ]
+      },
+      {
+        "name": "Staff Software Engineer - Data Plane",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000955552"
+        ]
+      },
+      {
+        "name": "Staff Software Engineer, Data Platform",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999906419"
+        ]
+      },
+      {
+        "name": "Staff Software Engineer, Enterprise Infrastructure",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000646528"
+        ]
+      },
+      {
+        "name": "Staff SW Engineer - Performance Engineering",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999249778"
+        ]
+      },
+      {
+        "name": "URGENT HIRING (Need TX Local): POS Tester: San Antonio, TX / Austin, TX (Onsite/Hybrid)",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000584599"
+        ]
+      }
+    ],
+    "confidence": "Medium"
+  },
+  "compensation": {
+    "disclosed_count": 27,
+    "disclosure_pct": 29.0,
+    "estimated_count": 66,
+    "unspecified_count": 0,
+    "normalized_count": 93,
+    "groups": [
+      {
+        "currency": "USD",
+        "kind": "Employer-disclosed",
+        "count": 27,
+        "observed_min": 20800.0,
+        "observed_max": 261600.0,
+        "p25": 148025.0,
+        "median": 169050.0,
+        "p75": 188000.0,
+        "recommended_band": [
+          148025.0,
+          188000.0
+        ],
+        "incomplete_ranges": 0,
+        "evidence_ids": [
+          "adzuna:us:6002285511",
+          "adzuna:us:6002289403",
+          "adzuna:us:6002350218",
+          "adzuna:us:6002637874",
+          "adzuna:us:6000673483",
+          "adzuna:us:6000935031",
+          "adzuna:us:6000995570",
+          "adzuna:us:6001012042",
+          "adzuna:us:6001140569",
+          "adzuna:us:6001190820",
+          "adzuna:us:6001300615",
+          "adzuna:us:6001303317",
+          "adzuna:us:6001338468",
+          "adzuna:us:6001359358",
+          "adzuna:us:6001423456",
+          "adzuna:us:6002043567",
+          "adzuna:us:5999249778",
+          "adzuna:us:5999249844",
+          "adzuna:us:5999249878",
+          "adzuna:us:5999249902",
+          "adzuna:us:5999277402",
+          "adzuna:us:5999301325",
+          "adzuna:us:5999404495",
+          "adzuna:us:5999502062",
+          "adzuna:us:5999562186",
+          "adzuna:us:5999796657",
+          "adzuna:us:6000450672"
+        ],
+        "confidence": "Medium"
+      },
+      {
+        "currency": "USD",
+        "kind": "Estimated",
+        "count": 66,
+        "observed_min": 51620.25,
+        "observed_max": 281713.25,
+        "p25": 131593.62,
+        "median": 162011.15,
+        "p75": 197952.41,
+        "recommended_band": null,
+        "incomplete_ranges": 0,
+        "evidence_ids": [
+          "adzuna:us:6002289368",
+          "adzuna:us:6002442083",
+          "adzuna:us:6002442338",
+          "adzuna:us:6002442420",
+          "adzuna:us:6002443309",
+          "adzuna:us:6002497719",
+          "adzuna:us:6002542882",
+          "adzuna:us:6002709028",
+          "adzuna:us:6002709254",
+          "adzuna:us:6002718407",
+          "adzuna:us:6002718465",
+          "adzuna:us:6002718582",
+          "adzuna:us:6002718616",
+          "adzuna:us:6002718685",
+          "adzuna:us:6000646528",
+          "adzuna:us:6000887414",
+          "adzuna:us:6000949844",
+          "adzuna:us:6000955552",
+          "adzuna:us:6001092841",
+          "adzuna:us:6001194900",
+          "adzuna:us:6001209512",
+          "adzuna:us:6001430944",
+          "adzuna:us:6001430962",
+          "adzuna:us:6001433224",
+          "adzuna:us:6001439415",
+          "adzuna:us:6001443450",
+          "adzuna:us:6001443778",
+          "adzuna:us:6001449624",
+          "adzuna:us:6001449679",
+          "adzuna:us:6001449695",
+          "adzuna:us:6001449718",
+          "adzuna:us:6001449943",
+          "adzuna:us:6001449944",
+          "adzuna:us:5999304862",
+          "adzuna:us:5999307225",
+          "adzuna:us:5999513856",
+          "adzuna:us:5999600918",
+          "adzuna:us:5999904180",
+          "adzuna:us:5999905957",
+          "adzuna:us:5999906028",
+          "adzuna:us:5999906379",
+          "adzuna:us:5999906400",
+          "adzuna:us:5999906419",
+          "adzuna:us:5999907917",
+          "adzuna:us:5999908051",
+          "adzuna:us:5999915980",
+          "adzuna:us:5999916860",
+          "adzuna:us:5999925945",
+          "adzuna:us:5999928531",
+          "adzuna:us:5999928559",
+          "adzuna:us:5999928568",
+          "adzuna:us:5999928581",
+          "adzuna:us:5999928600",
+          "adzuna:us:5999928631",
+          "adzuna:us:5999928650",
+          "adzuna:us:5999928693",
+          "adzuna:us:5999928716",
+          "adzuna:us:5999928718",
+          "adzuna:us:5999928832",
+          "adzuna:us:6000301951",
+          "adzuna:us:6000390895",
+          "adzuna:us:6000390924",
+          "adzuna:us:6000452337",
+          "adzuna:us:6000584599",
+          "adzuna:us:6000585309",
+          "adzuna:us:6000602897"
+        ],
+        "confidence": "Low"
+      }
+    ],
+    "confidence": "Medium"
+  },
+  "skills": {
+    "coverage": 38,
+    "items": [
+      {
+        "name": "Software Architecture",
+        "count": 7,
+        "evidence_ids": [
+          "adzuna:us:6002497719",
+          "adzuna:us:6000949844",
+          "adzuna:us:6001012042",
+          "adzuna:us:5999928531",
+          "adzuna:us:5999928559",
+          "adzuna:us:5999928568",
+          "adzuna:us:6000390895"
+        ],
+        "kind": "Technical",
+        "percentage": 7.5
+      },
+      {
+        "name": "Cloud Infrastructure",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:us:6002443309",
+          "adzuna:us:6001140569",
+          "adzuna:us:6001449695"
+        ],
+        "kind": "Technical",
+        "percentage": 3.2
+      },
+      {
+        "name": "React",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:us:6001443450",
+          "adzuna:us:6000301951",
+          "adzuna:us:6000585309"
+        ],
+        "kind": "Technical",
+        "percentage": 3.2
+      },
+      {
+        "name": "Software Development",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:us:6002718407",
+          "adzuna:us:6001209512",
+          "adzuna:us:5999928600"
+        ],
+        "kind": "Technical",
+        "percentage": 3.2
+      },
+      {
+        "name": "Software Engineering",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:us:6001338468",
+          "adzuna:us:6001359358",
+          "adzuna:us:5999925945"
+        ],
+        "kind": "Technical",
+        "percentage": 3.2
+      },
+      {
+        "name": "Amazon Web Services",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6000646528",
+          "adzuna:us:6001190820"
+        ],
+        "kind": "Technical",
+        "percentage": 2.2
+      },
+      {
+        "name": "cloud services",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6001449624",
+          "adzuna:us:6000390924"
+        ],
+        "kind": "Technical",
+        "percentage": 2.2
+      },
+      {
+        "name": "distributed systems",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6001449695",
+          "adzuna:us:5999928631"
+        ],
+        "kind": "Technical",
+        "percentage": 2.2
+      },
+      {
+        "name": "Generative AI",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:5999906400",
+          "adzuna:us:6000452337"
+        ],
+        "kind": "Technical",
+        "percentage": 2.2
+      },
+      {
+        "name": "Java",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:5999502062",
+          "adzuna:us:6000301951"
+        ],
+        "kind": "Technical",
+        "percentage": 2.2
+      },
+      {
+        "name": "SQL",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:us:6000301951",
+          "adzuna:us:6000450672"
+        ],
+        "kind": "Technical",
+        "percentage": 2.2
+      },
+      {
+        "name": "AI",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000935031"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "API Testing",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000584599"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Application Architecture",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001449944"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "C#",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000450672"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "C/C++",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000584599"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "capacity planning",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001449679"
+        ],
+        "kind": "Professional",
+        "percentage": 1.1
+      },
+      {
+        "name": "cloud-native software",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999307225"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Data Engineering",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999928718"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "debugging",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001449718"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "distributed services",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001449718"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Embedded Software",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001423456"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Linux",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999502062"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Machine learning",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999906400"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Microservices",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000301951"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "networking protocols",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999796657"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Node.js",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001443450"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "PostgreSQL",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6001443450"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "retrieval-augmented generation",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999906400"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Shell Scripts",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999502062"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Spring Boot",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000301951"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Terraform",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:6000646528"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      },
+      {
+        "name": "Virtual Networking",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:us:5999928693"
+        ],
+        "kind": "Technical",
+        "percentage": 1.1
+      }
+    ],
+    "priority": [],
+    "confidence": "Low"
+  },
+  "recommendations": [
+    "Prioritize swift interview execution to secure qualified engineering candidates in a competitive regional market.",
+    "Engage actively with prospective engineering talent through targeted outreach initiatives to highlight organizational culture and technical challenges."
+  ],
+  "outlook": {
+    "classification": "Competitive",
+    "explanation": "Posting activity and the observed mix of technical requirements support a measured recruiting plan.",
+    "confidence": "Medium",
+    "evidence_ids": [
+      "adzuna:us:6002285511",
+      "adzuna:us:6002289368",
+      "adzuna:us:6002289403",
+      "adzuna:us:6002350218",
+      "adzuna:us:6002442083",
+      "adzuna:us:6002442338",
+      "adzuna:us:6002442420",
+      "adzuna:us:6002443309",
+      "adzuna:us:6002497719",
+      "adzuna:us:6002542882",
+      "adzuna:us:6002637874",
+      "adzuna:us:6002709028",
+      "adzuna:us:6002709254",
+      "adzuna:us:6002718407",
+      "adzuna:us:6002718465",
+      "adzuna:us:6002718582",
+      "adzuna:us:6002718616",
+      "adzuna:us:6002718685",
+      "adzuna:us:6000646528",
+      "adzuna:us:6000673483",
+      "adzuna:us:6000887414",
+      "adzuna:us:6000935031",
+      "adzuna:us:6000949844",
+      "adzuna:us:6000955552",
+      "adzuna:us:6000995570",
+      "adzuna:us:6001012042",
+      "adzuna:us:6001092841",
+      "adzuna:us:6001140569",
+      "adzuna:us:6001190820",
+      "adzuna:us:6001194900",
+      "adzuna:us:6001209512",
+      "adzuna:us:6001300615",
+      "adzuna:us:6001303317",
+      "adzuna:us:6001338468",
+      "adzuna:us:6001359358",
+      "adzuna:us:6001423456",
+      "adzuna:us:6001430944",
+      "adzuna:us:6001430962",
+      "adzuna:us:6001433224",
+      "adzuna:us:6001439415",
+      "adzuna:us:6001443450",
+      "adzuna:us:6001443778",
+      "adzuna:us:6001449624",
+      "adzuna:us:6001449679",
+      "adzuna:us:6001449695",
+      "adzuna:us:6001449718",
+      "adzuna:us:6001449943",
+      "adzuna:us:6001449944",
+      "adzuna:us:6002043567",
+      "adzuna:us:5999249778",
+      "adzuna:us:5999249844",
+      "adzuna:us:5999249878",
+      "adzuna:us:5999249902",
+      "adzuna:us:5999277402",
+      "adzuna:us:5999301325",
+      "adzuna:us:5999304862",
+      "adzuna:us:5999307225",
+      "adzuna:us:5999404495",
+      "adzuna:us:5999502062",
+      "adzuna:us:5999513856",
+      "adzuna:us:5999562186",
+      "adzuna:us:5999600918",
+      "adzuna:us:5999796657",
+      "adzuna:us:5999904180",
+      "adzuna:us:5999905957",
+      "adzuna:us:5999906028",
+      "adzuna:us:5999906379",
+      "adzuna:us:5999906400",
+      "adzuna:us:5999906419",
+      "adzuna:us:5999907917",
+      "adzuna:us:5999908051",
+      "adzuna:us:5999915980",
+      "adzuna:us:5999916860",
+      "adzuna:us:5999925945",
+      "adzuna:us:5999928531",
+      "adzuna:us:5999928559",
+      "adzuna:us:5999928568",
+      "adzuna:us:5999928581",
+      "adzuna:us:5999928600",
+      "adzuna:us:5999928631",
+      "adzuna:us:5999928650",
+      "adzuna:us:5999928693",
+      "adzuna:us:5999928716",
+      "adzuna:us:5999928718",
+      "adzuna:us:5999928832",
+      "adzuna:us:6000301951",
+      "adzuna:us:6000390895",
+      "adzuna:us:6000390924",
+      "adzuna:us:6000450672",
+      "adzuna:us:6000452337",
+      "adzuna:us:6000584599",
+      "adzuna:us:6000585309",
+      "adzuna:us:6000602897"
+    ],
+    "limitations": [
+      "Job adverts show hiring activity and advertised requirements. Candidate supply, applicant conversion, and time to fill require separate evidence."
+    ]
+  },
+  "overall_confidence": "Medium",
+  "evidence": [
+    {
+      "id": "adzuna:us:6002285511",
+      "title": "Software Engineer, Infrastructure",
+      "employer": "Neuralink",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002285511?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Software Engineer, Infrastructure",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 138000.0,
+        "maximum": 200000.0
+      },
+      "annual_minimum": 138000.0,
+      "annual_maximum": 200000.0,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002289368",
+      "title": "Senior Software Engineer-Full Stack",
+      "employer": "Cloudera",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002289368?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Senior Software Engineer-Full Stack",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 196724.02,
+        "maximum": 196724.02
+      },
+      "annual_minimum": 196724.02,
+      "annual_maximum": 196724.02,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002289403",
+      "title": "Manager, Software Engineering",
+      "employer": "Jeppesen ForeFlight Careers",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002289403?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Jeppesen ForeFlight is seeking an Engineering Manager to lead the team that builds and operates aviation data products",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 163000.0,
+        "maximum": 200000.0
+      },
+      "annual_minimum": 163000.0,
+      "annual_maximum": 200000.0,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002350218",
+      "title": "Software Development Engineer II, Amazon Flex, Last Mile - UTX",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6002350218?se=qOkd5y338RGSCe0hnxOY1A&utm_medium=api&utm_source=d90dc964&v=9EF3DAAC131D16F06323A113A522221554D7D930",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Software Development Engineer II, Amazon Flex, Last Mile - UTX",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 143700.0,
+        "maximum": 194400.0
+      },
+      "annual_minimum": 143700.0,
+      "annual_maximum": 194400.0,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002442083",
+      "title": "Senior Compiler Engineer – GPU Compute",
+      "employer": "NVIDIA",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002442083?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Senior Compiler Engineer – GPU Compute",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 247359.06,
+        "maximum": 247359.06
+      },
+      "annual_minimum": 247359.06,
+      "annual_maximum": 247359.06,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002442338",
+      "title": "Edge & Enterprise System Solution Software Architect",
+      "employer": "AMD",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002442338?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Edge & Enterprise System Solution Software Architect",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 224601.83,
+        "maximum": 224601.83
+      },
+      "annual_minimum": 224601.83,
+      "annual_maximum": 224601.83,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002442420",
+      "title": "Senior Software Engineer, AI Compute Scheduling",
+      "employer": "NVIDIA",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002442420?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Senior Software Engineer, AI Compute Scheduling",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 209600.44,
+        "maximum": 209600.44
+      },
+      "annual_minimum": 209600.44,
+      "annual_maximum": 209600.44,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002443309",
+      "title": "Senior Platform Software Engineer",
+      "employer": "Oracle Corporation",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002443309?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Oracle Cloud Infrastructure (OCI) is building the next generation of enterprise cloud services at global scale.",
+      "skills": [
+        {
+          "name": "Cloud Infrastructure",
+          "kind": "Technical",
+          "quote": "Oracle Cloud Infrastructure (OCI) is building the next generation of enterprise cloud services at global scale."
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 133983.81,
+        "maximum": 133983.81
+      },
+      "annual_minimum": 133983.81,
+      "annual_maximum": 133983.81,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002497719",
+      "title": "Software Developer 2",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6002497719?se=qOkd5y338RGSCe0hnxOY1A&utm_medium=api&utm_source=d90dc964&v=63AE89B7F90ECC89A7F92DD842272DF56F9BB467",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software. As a member of the software engineering division, apply knowledge of software architecture",
+      "skills": [
+        {
+          "name": "Software Architecture",
+          "kind": "Technical",
+          "quote": "apply knowledge of software architecture to perform tasks associated with developing, debugging, or designing software applications"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 150495.16,
+        "maximum": 150495.16
+      },
+      "annual_minimum": 150495.16,
+      "annual_maximum": 150495.16,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002542882",
+      "title": "Associate Software Engineer",
+      "employer": "Fortive",
+      "location": "Balcones, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002542882?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Accruent is seeking an Associate Software Engineer to help build and modernize SaaS software using AI-native engineering practices.",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 121083.08,
+        "maximum": 121083.08
+      },
+      "annual_minimum": 121083.08,
+      "annual_maximum": 121083.08,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002637874",
+      "title": "Senior Backend Engineer",
+      "employer": "Vay",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002637874?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Senior Backend Engineer Ever imagined saying, “I helped launch the future of transportation”?",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 20800.0,
+        "maximum": 20800.0
+      },
+      "annual_minimum": 20800.0,
+      "annual_maximum": 20800.0,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002709028",
+      "title": "Mobile Developer - Manager - Project, Lead Software Engineer II",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002709028?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Mobile Developer - Manager - Project, Lead Software Engineer II",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 164500.33,
+        "maximum": 164500.33
+      },
+      "annual_minimum": 164500.33,
+      "annual_maximum": 164500.33,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002709254",
+      "title": "Appian Architect - Software Engineer",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002709254?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Appian Architect - Software Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 165293.38,
+        "maximum": 165293.38
+      },
+      "annual_minimum": 165293.38,
+      "annual_maximum": 165293.38,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002718407",
+      "title": "Principal Platform Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002718407?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "The Full Stack Developer designs, enhances, and supports applications and platform services",
+      "skills": [
+        {
+          "name": "Software Development",
+          "kind": "Technical",
+          "quote": "hands-on software development"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 174305.61,
+        "maximum": 174305.61
+      },
+      "annual_minimum": 174305.61,
+      "annual_maximum": 174305.61,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002718465",
+      "title": "Principal Core Infrastructure Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002718465?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "seeking a skilled Software Engineer to join our newly established Cloud Performance Organization",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 224258.94,
+        "maximum": 224258.94
+      },
+      "annual_minimum": 224258.94,
+      "annual_maximum": 224258.94,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002718582",
+      "title": "Intern Conversion - Platform Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002718582?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Platform Software Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 91489.35,
+        "maximum": 91489.35
+      },
+      "annual_minimum": 91489.35,
+      "annual_maximum": 91489.35,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002718616",
+      "title": "Intern Conversion - Application Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002718616?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Application Software Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 95813.2,
+        "maximum": 95813.2
+      },
+      "annual_minimum": 95813.2,
+      "annual_maximum": 95813.2,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002718685",
+      "title": "Principal Application Software Engineer (IC4) - Clinical AI Product, Oracle Health",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002718685?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "We're hiring a Principal Application Software Engineer to help build a clinical AI product",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 237171.16,
+        "maximum": 237171.16
+      },
+      "annual_minimum": 237171.16,
+      "annual_maximum": 237171.16,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6000646528",
+      "title": "Staff Software Engineer, Enterprise Infrastructure",
+      "employer": "T1 Energy",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000646528?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Staff Software Engineer for Enterprise Infrastructure",
+      "skills": [
+        {
+          "name": "Terraform",
+          "kind": "Technical",
+          "quote": "review and shape Terraform"
+        },
+        {
+          "name": "Amazon Web Services",
+          "kind": "Technical",
+          "quote": "Amazon Web Services (AWS)"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 135504.11,
+        "maximum": 135504.11
+      },
+      "annual_minimum": 135504.11,
+      "annual_maximum": 135504.11,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000673483",
+      "title": "Senior Software Engineer I, Product Partnerships",
+      "employer": "Braze",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000673483?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Senior Software Engineer I, Product Partnerships",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 144000.0,
+        "maximum": 234000.0
+      },
+      "annual_minimum": 144000.0,
+      "annual_maximum": 234000.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000887414",
+      "title": "Software Engineer - Agentic Platform",
+      "employer": "PEAK6",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000887414?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Software Engineer - Agentic Platform",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 117724.75,
+        "maximum": 117724.75
+      },
+      "annual_minimum": 117724.75,
+      "annual_maximum": 117724.75,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000935031",
+      "title": "Sr. Software Development Engineer, Agentic AI",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6000935031?se=vCx58y338RGj6o5JssM-ew&utm_medium=api&utm_source=d90dc964&v=432A4DE7B4557429B8EC8B24B85150E1E2F8ADB2",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Sr. Software Development Engineer, Agentic AI",
+      "skills": [
+        {
+          "name": "AI",
+          "kind": "Technical",
+          "quote": "AI is changing how people work"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 168100.0,
+        "maximum": 227400.0
+      },
+      "annual_minimum": 168100.0,
+      "annual_maximum": 227400.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000949844",
+      "title": "Software Developer 2",
+      "employer": "Oracle",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000949844?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software.",
+      "skills": [
+        {
+          "name": "Software Architecture",
+          "kind": "Technical",
+          "quote": "apply knowledge of software architecture"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 131966.23,
+        "maximum": 131966.23
+      },
+      "annual_minimum": 131966.23,
+      "annual_maximum": 131966.23,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000955552",
+      "title": "Staff Software Engineer - Data Plane",
+      "employer": "Vectra",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000955552?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Staff Software Engineer - Data Plane",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 145007.75,
+        "maximum": 145007.75
+      },
+      "annual_minimum": 145007.75,
+      "annual_maximum": 145007.75,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000995570",
+      "title": "Staff Software Engineer",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000995570?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Staff Software Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 134500.0,
+        "maximum": 214700.0
+      },
+      "annual_minimum": 134500.0,
+      "annual_maximum": 214700.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001012042",
+      "title": "Software Developer 3",
+      "employer": "Oracle",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001012042?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software.",
+      "skills": [
+        {
+          "name": "Software Architecture",
+          "kind": "Technical",
+          "quote": "apply knowledge of software architecture"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 96500.0,
+        "maximum": 209500.0
+      },
+      "annual_minimum": 96500.0,
+      "annual_maximum": 209500.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001092841",
+      "title": "Sr. Manager, Software Engineering",
+      "employer": "Q2 Software",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001092841?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Sr. Manager, Software Engineering",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 88156.04,
+        "maximum": 88156.04
+      },
+      "annual_minimum": 88156.04,
+      "annual_maximum": 88156.04,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001140569",
+      "title": "Senior Software Engineer, Core Infrastructure",
+      "employer": "Oracle",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001140569?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "You'll design and build the services that make this possible.",
+      "skills": [
+        {
+          "name": "Cloud Infrastructure",
+          "kind": "Technical",
+          "quote": "Oracle Cloud Infrastructure's Cross Domain Solutions"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 79200.0,
+        "maximum": 209500.0
+      },
+      "annual_minimum": 79200.0,
+      "annual_maximum": 209500.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001190820",
+      "title": "Software Development Engineer, Workshop Studio",
+      "employer": "Workshop Studio",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6001190820?se=vCx58y338RGj6o5JssM-ew&utm_medium=api&utm_source=d90dc964&v=11FE1CA2582CCD1A0BA0B5B869F8FEC3ACF6D129",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "The Workshop Studio engineering team owns the full platform stack",
+      "skills": [
+        {
+          "name": "Amazon Web Services",
+          "kind": "Technical",
+          "quote": "AWS platform that powers hands-on technical learning"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 143700.0,
+        "maximum": 194400.0
+      },
+      "annual_minimum": 143700.0,
+      "annual_maximum": 194400.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001194900",
+      "title": "Principal Software Engineer",
+      "employer": "Care.com",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001194900?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "We are seeking a highly motivated individual to join the Technology team as a Principal Software Engineer.",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 146641.23,
+        "maximum": 146641.23
+      },
+      "annual_minimum": 146641.23,
+      "annual_maximum": 146641.23,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001209512",
+      "title": "Senior Audio Software Development Engineer",
+      "employer": "HP",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001209512?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Senior Audio Software Development Engineer Description - Job Summary We are seeking an Embedded Audio Engineer L4/5",
+      "skills": [
+        {
+          "name": "Software Development",
+          "kind": "Technical",
+          "quote": "Software Development Engineer"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 122698.5,
+        "maximum": 122698.5
+      },
+      "annual_minimum": 122698.5,
+      "annual_maximum": 122698.5,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001300615",
+      "title": "Software Engineering Technical Leader (Identity Engineering - SSO)",
+      "employer": "Cisco",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001300615?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Software Engineering Technical Leader (Identity Engineering - SSO)",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 151600.0,
+        "maximum": 222400.0
+      },
+      "annual_minimum": 151600.0,
+      "annual_maximum": 222400.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001303317",
+      "title": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6001303317?se=vCx58y338RGj6o5JssM-ew&utm_medium=api&utm_source=d90dc964&v=86FABFF629AA804533A5C7959BCBEE1ED87EC64F",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Software Development Engineer, Measurement, Ad Tech, and Data Science (MADS)",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 143700.0,
+        "maximum": 194400.0
+      },
+      "annual_minimum": 143700.0,
+      "annual_maximum": 194400.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001338468",
+      "title": "Software Developer 2",
+      "employer": "Oracle",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001338468?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software. As a member of the software engineering division",
+      "skills": [
+        {
+          "name": "Software Engineering",
+          "kind": "Technical",
+          "quote": "software engineering division"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 83000.0,
+        "maximum": 166100.0
+      },
+      "annual_minimum": 83000.0,
+      "annual_maximum": 166100.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001359358",
+      "title": "Software Developer 2",
+      "employer": "Oracle",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001359358?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software. As a member of the software engineering division",
+      "skills": [
+        {
+          "name": "Software Engineering",
+          "kind": "Technical",
+          "quote": "software engineering division"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 124384.0,
+        "maximum": 158999.0
+      },
+      "annual_minimum": 124384.0,
+      "annual_maximum": 158999.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001423456",
+      "title": "Sr. Software Dev Engineer, Amazon Leo Customer Terminal Software",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6001423456?se=vCx58y338RGj6o5JssM-ew&utm_medium=api&utm_source=d90dc964&v=5120EDDDF976ED4297CEA119A1A939261313508E",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "You will design, develop, and deploy reliable embedded software for large quantity of consumer electronic products.",
+      "skills": [
+        {
+          "name": "Embedded Software",
+          "kind": "Technical",
+          "quote": "design, develop, and deploy reliable embedded software"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 168100.0,
+        "maximum": 227400.0
+      },
+      "annual_minimum": 168100.0,
+      "annual_maximum": 227400.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001430944",
+      "title": "Sr. Software Engineer",
+      "employer": "Cisco",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001430944?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "As a Senior Software Engineer within CIQ Services, you will operate with autonomy to architect and deliver critical engineering intelligence solutions.",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 172446.16,
+        "maximum": 172446.16
+      },
+      "annual_minimum": 172446.16,
+      "annual_maximum": 172446.16,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001430962",
+      "title": "Software Engineering Technical Leader (Remote), Splunk Unified Dashboard",
+      "employer": "Cisco",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001430962?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Software Engineering Technical Leader (Remote), Splunk Unified Dashboard",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 165656.81,
+        "maximum": 165656.81
+      },
+      "annual_minimum": 165656.81,
+      "annual_maximum": 165656.81,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001433224",
+      "title": ".NET Developer/Tester - Clearance Required",
+      "employer": "Deloitte",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001433224?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "As a Project Software Engineer II on the project, you will des…",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 156086.58,
+        "maximum": 156086.58
+      },
+      "annual_minimum": 156086.58,
+      "annual_maximum": 156086.58,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001439415",
+      "title": "Associate Software Engineer",
+      "employer": "Fortive Corporation",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001439415?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Accruent is seeking an Associate Software Engineer to help build and modernize SaaS software using AI-native engineering practices.",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 124954.08,
+        "maximum": 124954.08
+      },
+      "annual_minimum": 124954.08,
+      "annual_maximum": 124954.08,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001443450",
+      "title": "Senior Full Stack Engineer - NBA",
+      "employer": "Humana",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001443450?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Senior Full Stack Engineer - NBA",
+      "skills": [
+        {
+          "name": "React",
+          "kind": "Technical",
+          "quote": "Built on React, Node.js, PostgreSQL, and Kafka-based integration patterns"
+        },
+        {
+          "name": "Node.js",
+          "kind": "Technical",
+          "quote": "Built on React, Node.js, PostgreSQL, and Kafka-based integration patterns"
+        },
+        {
+          "name": "PostgreSQL",
+          "kind": "Technical",
+          "quote": "Built on React, Node.js, PostgreSQL, and Kafka-based integration patterns"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 201022.69,
+        "maximum": 201022.69
+      },
+      "annual_minimum": 201022.69,
+      "annual_maximum": 201022.69,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001443778",
+      "title": "Senior Software Engineer - Confluent, Product Security Access Management",
+      "employer": "IBM",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001443778?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Senior Software Engineer - Confluent, Product Security Access Management",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 233619.56,
+        "maximum": 233619.56
+      },
+      "annual_minimum": 233619.56,
+      "annual_maximum": 233619.56,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001449624",
+      "title": "Senior Software Engineer, Core Infrastructure",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001449624?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Senior Software Engineer, Core Infrastructure",
+      "skills": [
+        {
+          "name": "cloud services",
+          "kind": "Technical",
+          "quote": "operate cloud services in environments without internet access"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 242481.5,
+        "maximum": 242481.5
+      },
+      "annual_minimum": 242481.5,
+      "annual_maximum": 242481.5,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001449679",
+      "title": "Principal Platform Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001449679?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Principal Platform Software Engineer",
+      "skills": [
+        {
+          "name": "capacity planning",
+          "kind": "Professional",
+          "quote": "Drives observability standards, capacity planning, and resilience patterns"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 180224.62,
+        "maximum": 180224.62
+      },
+      "annual_minimum": 180224.62,
+      "annual_maximum": 180224.62,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001449695",
+      "title": "Principal Application Software Engineer- Oracle Health",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001449695?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Principal Application Software Engineer- Oracle Health",
+      "skills": [
+        {
+          "name": "cloud infrastructure",
+          "kind": "Technical",
+          "quote": "contribute across platform engineering, cloud infrastructure, distributed systems"
+        },
+        {
+          "name": "distributed systems",
+          "kind": "Technical",
+          "quote": "contribute across platform engineering, cloud infrastructure, distributed systems"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 197724.83,
+        "maximum": 197724.83
+      },
+      "annual_minimum": 197724.83,
+      "annual_maximum": 197724.83,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001449718",
+      "title": "Senior Platform Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001449718?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Senior Platform Software Engineer",
+      "skills": [
+        {
+          "name": "debugging",
+          "kind": "Technical",
+          "quote": "Performs deep debugging across a bounded set of distributed services"
+        },
+        {
+          "name": "distributed services",
+          "kind": "Technical",
+          "quote": "Performs deep debugging across a bounded set of distributed services"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 133547.14,
+        "maximum": 133547.14
+      },
+      "annual_minimum": 133547.14,
+      "annual_maximum": 133547.14,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6001449943",
+      "title": "Principal Platform Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001449943?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Principal Platform Software Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 275098.16,
+        "maximum": 275098.16
+      },
+      "annual_minimum": 275098.16,
+      "annual_maximum": 275098.16,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6001449944",
+      "title": "Lead Principal Application Software Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6001449944?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Lead Principal Application Software Engineer",
+      "skills": [
+        {
+          "name": "Application Architecture",
+          "kind": "Technical",
+          "quote": "you'll own application architecture, technical strategy, and engineering roadmaps"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 218679.3,
+        "maximum": 218679.3
+      },
+      "annual_minimum": 218679.3,
+      "annual_maximum": 218679.3,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:6002043567",
+      "title": "Java Developer",
+      "employer": "CONFIDENTIAL",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6002043567?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Java Developer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 135200.0,
+        "maximum": 176800.0
+      },
+      "annual_minimum": 135200.0,
+      "annual_maximum": 176800.0,
+      "retrieved_at": "2026-12-13T19:46:35.648290Z"
+    },
+    {
+      "id": "adzuna:us:5999249778",
+      "title": "Staff SW Engineer - Performance Engineering",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999249778?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Staff SW Engineer - Performance Engineering",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 133300.0,
+        "maximum": 213400.0
+      },
+      "annual_minimum": 133300.0,
+      "annual_maximum": 213400.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999249844",
+      "title": "Software Engineer - SDET",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999249844?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Software Engineer - SDET",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 86500.0,
+        "maximum": 134400.0
+      },
+      "annual_minimum": 86500.0,
+      "annual_maximum": 134400.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999249878",
+      "title": "Software Engineer - Sr. Consultant level",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999249878?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Software Engineer - Sr. Consultant level",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 152200.0,
+        "maximum": 243700.0
+      },
+      "annual_minimum": 152200.0,
+      "annual_maximum": 243700.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999249902",
+      "title": "Sr. Manager, Software Engineering",
+      "employer": "Visa",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999249902?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Sr. Manager, Software Engineering",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 163300.0,
+        "maximum": 261600.0
+      },
+      "annual_minimum": 163300.0,
+      "annual_maximum": 261600.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999277402",
+      "title": "Software Engineer, Native iOS and Android",
+      "employer": "Verisoul",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999277402?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Software Engineer, Native iOS and Android",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 160000.0,
+        "maximum": 220000.0
+      },
+      "annual_minimum": 160000.0,
+      "annual_maximum": 220000.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999301325",
+      "title": "Automation Software Engineer (E2)",
+      "employer": "APPLIED MATERIALS",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999301325?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Automation Software Engineer (E2)",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 108000.0,
+        "maximum": 148500.0
+      },
+      "annual_minimum": 108000.0,
+      "annual_maximum": 148500.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999304862",
+      "title": "Senior Staff DevOps Engineer",
+      "employer": "CesiumAstro",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999304862?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Senior Staff DevOps Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 121594.32,
+        "maximum": 121594.32
+      },
+      "annual_minimum": 121594.32,
+      "annual_maximum": 121594.32,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999307225",
+      "title": "Software Engineer",
+      "employer": "Emerson",
+      "location": "Balcones, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999307225?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Our Product R&D team develops cloud-native software that enables customers to collect, analyze, and act on engineering and manufacturing data at scale. We are looking for a motivated entry-level software engineer",
+      "skills": [
+        {
+          "name": "cloud-native software",
+          "kind": "Technical",
+          "quote": "Our Product R&D team develops cloud-native software"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 128320.85,
+        "maximum": 128320.85
+      },
+      "annual_minimum": 128320.85,
+      "annual_maximum": 128320.85,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999404495",
+      "title": "Senior Software Engineer, Documents",
+      "employer": "GoodLeap",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999404495?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Senior Software Engineer, Documents",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 131700.0,
+        "maximum": 171700.0
+      },
+      "annual_minimum": 131700.0,
+      "annual_maximum": 171700.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999502062",
+      "title": "Quality Assurance Engineer III - AMZ15713.17",
+      "employer": "Amazon",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/5999502062?se=qI8G-S338RGtX7yeciEipw&utm_medium=api&utm_source=d90dc964&v=7AE00D1FCA4CF16E5F493D484B327F8ABF01D1A7",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Quality Assurance Engineer III",
+      "skills": [
+        {
+          "name": "Java",
+          "kind": "Technical",
+          "quote": "Java"
+        },
+        {
+          "name": "Shell Scripts",
+          "kind": "Technical",
+          "quote": "Shell Scripts"
+        },
+        {
+          "name": "Linux",
+          "kind": "Technical",
+          "quote": "Linux"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 167149.0,
+        "maximum": 180300.0
+      },
+      "annual_minimum": 167149.0,
+      "annual_maximum": 180300.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999513856",
+      "title": "Principal Manager, NA & EU Product Engineering",
+      "employer": "Merck",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999513856?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Principal Manager, NA & EU Product Engineering",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 168623.11,
+        "maximum": 168623.11
+      },
+      "annual_minimum": 168623.11,
+      "annual_maximum": 168623.11,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999562186",
+      "title": "Product Engineer",
+      "employer": "Fresno Summit Advisors",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999562186?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Product Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 200000.0,
+        "maximum": 260000.0
+      },
+      "annual_minimum": 200000.0,
+      "annual_maximum": 260000.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999600918",
+      "title": "Staff Software Engineer",
+      "employer": "Esper",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999600918?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Staff Software Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 146791.52,
+        "maximum": 146791.52
+      },
+      "annual_minimum": 146791.52,
+      "annual_maximum": 146791.52,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999796657",
+      "title": "Software Verification Engineer - Networking",
+      "employer": "NVIDIA",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999796657?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Software Verification Engineer - Networking",
+      "skills": [
+        {
+          "name": "networking protocols",
+          "kind": "Technical",
+          "quote": "networking protocols"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 120000.0,
+        "maximum": 247000.0
+      },
+      "annual_minimum": 120000.0,
+      "annual_maximum": 247000.0,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999904180",
+      "title": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
+      "employer": "Capital One",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999904180?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Senior Director, Full-stack Engineer (Remote-Eligible) - Global Payment Network",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 272125.34,
+        "maximum": 272125.34
+      },
+      "annual_minimum": 272125.34,
+      "annual_maximum": 272125.34,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999905957",
+      "title": "Software Engineering Technical Leader (Identity Engineering - SSO)",
+      "employer": "Cisco",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999905957?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Software Engineering Technical Leader (Identity Engineering - SSO)",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 167277.38,
+        "maximum": 167277.38
+      },
+      "annual_minimum": 167277.38,
+      "annual_maximum": 167277.38,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999906028",
+      "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
+      "employer": "Cisco",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999906028?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Software Engineer Full Stack / Backend I",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 119234.52,
+        "maximum": 119234.52
+      },
+      "annual_minimum": 119234.52,
+      "annual_maximum": 119234.52,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999906379",
+      "title": "Fusion Internship Program",
+      "employer": "Cognizant",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999906379?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Fusion Internship Program",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 81236.08,
+        "maximum": 81236.08
+      },
+      "annual_minimum": 81236.08,
+      "annual_maximum": 81236.08,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999906400",
+      "title": "Gen AI Lead",
+      "employer": "Cognizant",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999906400?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Gen AI Lead",
+      "skills": [
+        {
+          "name": "Machine learning",
+          "kind": "Technical",
+          "quote": "Machine Learning"
+        },
+        {
+          "name": "Generative AI",
+          "kind": "Technical",
+          "quote": "Generative AI"
+        },
+        {
+          "name": "retrieval-augmented generation",
+          "kind": "Technical",
+          "quote": "retrieval-augmented generation (RAG)"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 138913.16,
+        "maximum": 138913.16
+      },
+      "annual_minimum": 138913.16,
+      "annual_maximum": 138913.16,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999906419",
+      "title": "Staff Software Engineer, Data Platform",
+      "employer": "Coinbase",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999906419?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Staff Software Engineer, Data Platform",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 162457.05,
+        "maximum": 162457.05
+      },
+      "annual_minimum": 162457.05,
+      "annual_maximum": 162457.05,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999907917",
+      "title": ".Net/ Fullstack Engineer",
+      "employer": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999907917?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": ".Net/ Fullstack Engineer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 119522.44,
+        "maximum": 119522.44
+      },
+      "annual_minimum": 119522.44,
+      "annual_maximum": 119522.44,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999908051",
+      "title": "AI Site Reliability Engineer, AI.x",
+      "employer": "Charles Schwab",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999908051?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "AI Site Reliability Engineer, AI.x",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 188711.38,
+        "maximum": 188711.38
+      },
+      "annual_minimum": 188711.38,
+      "annual_maximum": 188711.38,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999915980",
+      "title": "Director, Software Engineering",
+      "employer": "Evolent",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999915980?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Director, Software Engineering",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 131327.44,
+        "maximum": 131327.44
+      },
+      "annual_minimum": 131327.44,
+      "annual_maximum": 131327.44,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999916860",
+      "title": "Cloud Platform Software Engineer - Global Connected Vehicle Platform",
+      "employer": "Ford Motor Company",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999916860?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Cloud Platform Software Engineer - Global Connected Vehicle Platform",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 131424.3,
+        "maximum": 131424.3
+      },
+      "annual_minimum": 131424.3,
+      "annual_maximum": 131424.3,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999925945",
+      "title": "Associate Engineer, Software Engineering",
+      "employer": "Maximus",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999925945?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Associate Engineer, Software Engineering",
+      "skills": [
+        {
+          "name": "software engineering",
+          "kind": "Technical",
+          "quote": "Software Engineering"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 90654.61,
+        "maximum": 90654.61
+      },
+      "annual_minimum": 90654.61,
+      "annual_maximum": 90654.61,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928531",
+      "title": "Software Developer 2",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928531?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software. As a member of the software engineering division",
+      "skills": [
+        {
+          "name": "software architecture",
+          "kind": "Technical",
+          "quote": "software architecture"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 198028.27,
+        "maximum": 198028.27
+      },
+      "annual_minimum": 198028.27,
+      "annual_maximum": 198028.27,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928559",
+      "title": "Software Developer 2",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928559?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software. As a member of the software engineering division",
+      "skills": [
+        {
+          "name": "software architecture",
+          "kind": "Technical",
+          "quote": "software architecture"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 181010.42,
+        "maximum": 181010.42
+      },
+      "annual_minimum": 181010.42,
+      "annual_maximum": 181010.42,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928568",
+      "title": "Software Developer 2",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928568?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software. As a member of the software engineering division",
+      "skills": [
+        {
+          "name": "software architecture",
+          "kind": "Technical",
+          "quote": "software architecture"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 148278.7,
+        "maximum": 148278.7
+      },
+      "annual_minimum": 148278.7,
+      "annual_maximum": 148278.7,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928581",
+      "title": "Software Developer 3",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928581?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software. As a member of the software engineering division, apply knowledge of software architecture to perform tasks associated with developing, debugging, or designing software applications",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 190211.4,
+        "maximum": 190211.4
+      },
+      "annual_minimum": 190211.4,
+      "annual_maximum": 190211.4,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928600",
+      "title": "Cleared Principal Site Reliability Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928600?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "engineering infrastructure solutions for scale and performance",
+      "skills": [
+        {
+          "name": "software development",
+          "kind": "Technical",
+          "quote": "software development"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 131469.42,
+        "maximum": 131469.42
+      },
+      "annual_minimum": 131469.42,
+      "annual_maximum": 131469.42,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928631",
+      "title": "Principal Core Infrastructure Engineer, GPU Data Plane",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928631?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "We are looking for a highly skilled distributed systems engineer to scale and optimize AI infrastructure components like GPU control plane and GPU data plane",
+      "skills": [
+        {
+          "name": "Distributed Systems",
+          "kind": "Technical",
+          "quote": "distributed systems engineer"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 190866.66,
+        "maximum": 190866.66
+      },
+      "annual_minimum": 190866.66,
+      "annual_maximum": 190866.66,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928650",
+      "title": "Firmware Architect",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928650?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Design, develop, troubleshoot and debug software programs for databases, applications, tools, networks etc.",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 174942.42,
+        "maximum": 174942.42
+      },
+      "annual_minimum": 174942.42,
+      "annual_maximum": 174942.42,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928693",
+      "title": "Principal Core Infrastructure Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928693?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "We are facing several engineering challenges in critical foundational virtual networking data-plane services that power the next gen OCI cloud.",
+      "skills": [
+        {
+          "name": "Virtual Networking",
+          "kind": "Technical",
+          "quote": "foundational virtual networking data-plane services"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 239692.84,
+        "maximum": 239692.84
+      },
+      "annual_minimum": 239692.84,
+      "annual_maximum": 239692.84,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928716",
+      "title": "Principal Data Systems Software Engineer - Graal Platform",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928716?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "The Oracle Database division is seeking a Principal Data Systems Engineer to help build and launch the Graal platform, a cloud runtime and development stack for durable, data-centric applications.",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 281713.25,
+        "maximum": 281713.25
+      },
+      "annual_minimum": 281713.25,
+      "annual_maximum": 281713.25,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928718",
+      "title": "Senior Data Engineer",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928718?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "You will work closely with engineers, architects, product managers, business stakeholders, and quality assurance specialists to translate business needs into maintainable technical solutions.",
+      "skills": [
+        {
+          "name": "Data Engineering",
+          "kind": "Technical",
+          "quote": "own the delivery of data engineering solutions"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 161565.25,
+        "maximum": 161565.25
+      },
+      "annual_minimum": 161565.25,
+      "annual_maximum": 161565.25,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:5999928832",
+      "title": "Director, Platform Software Engineering",
+      "employer": "Oracle",
+      "location": "Tarrytown, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/5999928832?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Leads a platform group; develops strategies and plans that standardize runtimes, APIs, and SDKs across several teams.",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 239741.31,
+        "maximum": 239741.31
+      },
+      "annual_minimum": 239741.31,
+      "annual_maximum": 239741.31,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:6000301951",
+      "title": "Principal Java Full Stack Engineer",
+      "employer": "QUANTUM TECHNOLOGIES LLC",
+      "location": "Bee Cave, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6000301951?se=qI8G-S338RGtX7yeciEipw&utm_medium=api&utm_source=d90dc964&v=3D0F65888FE918B9307CBB318F003F8105D2810B",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "We are seeking a Senior Full Stack Java Engineer / Technical Lead with 8 years of enterprise software engineering experience. The ideal candidate should have strong expertise in Core Java, Spring Boot, microservices, React, SQL, and Oracle",
+      "skills": [
+        {
+          "name": "Java",
+          "kind": "Technical",
+          "quote": "Core Java"
+        },
+        {
+          "name": "Spring Boot",
+          "kind": "Technical",
+          "quote": "Spring Boot"
+        },
+        {
+          "name": "Microservices",
+          "kind": "Technical",
+          "quote": "microservices"
+        },
+        {
+          "name": "React",
+          "kind": "Technical",
+          "quote": "React"
+        },
+        {
+          "name": "SQL",
+          "kind": "Technical",
+          "quote": "SQL"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 136938.7,
+        "maximum": 136938.7
+      },
+      "annual_minimum": 136938.7,
+      "annual_maximum": 136938.7,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:6000390895",
+      "title": "Software Developer 3",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6000390895?se=qI8G-S338RGtX7yeciEipw&utm_medium=api&utm_source=d90dc964&v=E69EB4DE40DF8ABD1C7D8586F97FF66826FB2321",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Design, develop, troubleshoot and/or test/QA software. As a member of the software engineering division, apply knowledge of software architecture to perform tasks associated with developing, debugging, or designing software applications",
+      "skills": [
+        {
+          "name": "Software Architecture",
+          "kind": "Technical",
+          "quote": "apply knowledge of software architecture to perform tasks associated with developing, debugging, or designing software applications"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 153435.61,
+        "maximum": 153435.61
+      },
+      "annual_minimum": 153435.61,
+      "annual_maximum": 153435.61,
+      "retrieved_at": "2026-12-13T19:47:05.681925Z"
+    },
+    {
+      "id": "adzuna:us:6000390924",
+      "title": "Senior Software Engineer, Core Infrastructure",
+      "employer": "Oracle Corporation",
+      "location": "Bee Cave, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/land/ad/6000390924?se=vCx58y338RGj6o5JssM-ew&utm_medium=api&utm_source=d90dc964&v=610BFEC149054D3406B2FDDEB7682F532A717059",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "You'll design and build the services that make this possible.",
+      "skills": [
+        {
+          "name": "Cloud Services",
+          "kind": "Technical",
+          "quote": "operate cloud services in environments"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 215174.66,
+        "maximum": 215174.66
+      },
+      "annual_minimum": 215174.66,
+      "annual_maximum": 215174.66,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000450672",
+      "title": "Senior Software Engineer (.NET C# and SQL)",
+      "employer": "Fathom Management LLC",
+      "location": "Travis Heights, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000450672?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Senior Software Engineer (.NET C# and SQL)",
+      "skills": [
+        {
+          "name": "C#",
+          "kind": "Technical",
+          "quote": ".NET C# and SQL"
+        },
+        {
+          "name": "SQL",
+          "kind": "Technical",
+          "quote": ".NET C# and SQL"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 110000.0,
+        "maximum": 120000.0
+      },
+      "annual_minimum": 110000.0,
+      "annual_maximum": 120000.0,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000452337",
+      "title": "GPS HST Software Engineer III",
+      "employer": "Deloitte",
+      "location": "Travis Heights, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000452337?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "GPS HST Software Engineer III",
+      "skills": [
+        {
+          "name": "Generative AI",
+          "kind": "Technical",
+          "quote": "advanced analytics, Generative AI"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 210909.39,
+        "maximum": 210909.39
+      },
+      "annual_minimum": 210909.39,
+      "annual_maximum": 210909.39,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000584599",
+      "title": "URGENT HIRING (Need TX Local): POS Tester: San Antonio, TX / Austin, TX (Onsite/Hybrid)",
+      "employer": "SPAR Information Systems LLC",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000584599?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "building a new quality engineering capability for our Point of Sale (POS) platform",
+      "skills": [
+        {
+          "name": "API Testing",
+          "kind": "Technical",
+          "quote": "API Testing - 5Yrs of Exp"
+        },
+        {
+          "name": "C/C++",
+          "kind": "Technical",
+          "quote": "C/C++ 6Yrs of Exp"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 51620.25,
+        "maximum": 51620.25
+      },
+      "annual_minimum": 51620.25,
+      "annual_maximum": 51620.25,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000585309",
+      "title": "Frontend Web Developer (React)",
+      "employer": "SoftPathTechnologies",
+      "location": "Dessau, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000585309?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Frontend Web Developer (React)",
+      "skills": [
+        {
+          "name": "React",
+          "kind": "Technical",
+          "quote": "Frontend Web Developer (React)"
+        }
+      ],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 138061.42,
+        "maximum": 138061.42
+      },
+      "annual_minimum": 138061.42,
+      "annual_maximum": 138061.42,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    },
+    {
+      "id": "adzuna:us:6000602897",
+      "title": "Full-Stack Web Developer",
+      "employer": "Ivanti",
+      "location": "Austin, Travis County",
+      "country": "us",
+      "url": "https://www.adzuna.com/details/6000602897?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-11",
+      "relevance_quote": "Full-Stack Web Developer",
+      "skills": [],
+      "salary": {
+        "currency": "USD",
+        "period": "annual",
+        "kind": "Estimated",
+        "minimum": 135462.62,
+        "maximum": 135462.62
+      },
+      "annual_minimum": 135462.62,
+      "annual_maximum": 135462.62,
+      "retrieved_at": "2026-12-13T19:46:56.189133Z"
+    }
+  ],
+  "valid_posting_ids": [
+    "adzuna:us:6002718685",
+    "adzuna:us:6002718616",
+    "adzuna:us:6002718582",
+    "adzuna:us:6002718465",
+    "adzuna:us:6002718464",
+    "adzuna:us:6002718407",
+    "adzuna:us:6002711555",
+    "adzuna:us:6002709254",
+    "adzuna:us:6002709028",
+    "adzuna:us:6002708624",
+    "adzuna:us:6002708042",
+    "adzuna:us:6002708023",
+    "adzuna:us:6002707984",
+    "adzuna:us:6002705688",
+    "adzuna:us:6002705421",
+    "adzuna:us:6002654385",
+    "adzuna:us:6002637874",
+    "adzuna:us:6002609347",
+    "adzuna:us:6002542882",
+    "adzuna:us:6002532627",
+    "adzuna:us:6002497719",
+    "adzuna:us:6002496828",
+    "adzuna:us:6002496191",
+    "adzuna:us:6002489461",
+    "adzuna:us:6002467849",
+    "adzuna:us:6002449479",
+    "adzuna:us:6002443676",
+    "adzuna:us:6002443309",
+    "adzuna:us:6002442977",
+    "adzuna:us:6002442906",
+    "adzuna:us:6002442420",
+    "adzuna:us:6002442338",
+    "adzuna:us:6002442323",
+    "adzuna:us:6002442083",
+    "adzuna:us:6002441544",
+    "adzuna:us:6002427581",
+    "adzuna:us:6002350218",
+    "adzuna:us:6002289403",
+    "adzuna:us:6002289368",
+    "adzuna:us:6002288583",
+    "adzuna:us:6002285769",
+    "adzuna:us:6002285511",
+    "adzuna:us:6002256577",
+    "adzuna:us:6002238844",
+    "adzuna:us:6002207524",
+    "adzuna:us:6002128789",
+    "adzuna:us:6002043567",
+    "adzuna:us:6001449944",
+    "adzuna:us:6001449943",
+    "adzuna:us:6001449759",
+    "adzuna:us:6001449718",
+    "adzuna:us:6001449695",
+    "adzuna:us:6001449679",
+    "adzuna:us:6001449624",
+    "adzuna:us:6001446277",
+    "adzuna:us:6001443778",
+    "adzuna:us:6001443611",
+    "adzuna:us:6001443450",
+    "adzuna:us:6001439808",
+    "adzuna:us:6001439824",
+    "adzuna:us:6001439415",
+    "adzuna:us:6001433401",
+    "adzuna:us:6001433224",
+    "adzuna:us:6001431974",
+    "adzuna:us:6001431617",
+    "adzuna:us:6001430962",
+    "adzuna:us:6001430944",
+    "adzuna:us:6001423456",
+    "adzuna:us:6001419201",
+    "adzuna:us:6001369924",
+    "adzuna:us:6001369707",
+    "adzuna:us:6001359358",
+    "adzuna:us:6001348160",
+    "adzuna:us:6001338468",
+    "adzuna:us:6001336288",
+    "adzuna:us:6001303317",
+    "adzuna:us:6001300615",
+    "adzuna:us:6001292734",
+    "adzuna:us:6001209512",
+    "adzuna:us:6001194900",
+    "adzuna:us:6001190820",
+    "adzuna:us:6001140569",
+    "adzuna:us:6001107402",
+    "adzuna:us:6001092841",
+    "adzuna:us:6001012042",
+    "adzuna:us:6000995570",
+    "adzuna:us:6000955552",
+    "adzuna:us:6000949844",
+    "adzuna:us:6000935031",
+    "adzuna:us:6000887414",
+    "adzuna:us:6000820508",
+    "adzuna:us:6000673483",
+    "adzuna:us:6000646528",
+    "adzuna:us:6000602897",
+    "adzuna:us:6000585309",
+    "adzuna:us:6000584599",
+    "adzuna:us:6000452337",
+    "adzuna:us:6000450672",
+    "adzuna:us:6000419038",
+    "adzuna:us:6000390924",
+    "adzuna:us:6000390895",
+    "adzuna:us:6000301951",
+    "adzuna:us:6000257118",
+    "adzuna:us:5999928832",
+    "adzuna:us:5999928716",
+    "adzuna:us:5999928718",
+    "adzuna:us:5999928693",
+    "adzuna:us:5999928581",
+    "adzuna:us:5999928650",
+    "adzuna:us:5999928631",
+    "adzuna:us:5999928600",
+    "adzuna:us:5999928531",
+    "adzuna:us:5999928559",
+    "adzuna:us:5999928568",
+    "adzuna:us:5999928273",
+    "adzuna:us:5999925945",
+    "adzuna:us:5999925920",
+    "adzuna:us:5999917527",
+    "adzuna:us:5999916860",
+    "adzuna:us:5999916071",
+    "adzuna:us:5999915980",
+    "adzuna:us:5999909352",
+    "adzuna:us:5999908051",
+    "adzuna:us:5999907917",
+    "adzuna:us:5999906400",
+    "adzuna:us:5999906419",
+    "adzuna:us:5999906379",
+    "adzuna:us:5999906028",
+    "adzuna:us:5999905957",
+    "adzuna:us:5999904757",
+    "adzuna:us:5999904180",
+    "adzuna:us:5999831552",
+    "adzuna:us:5999796657",
+    "adzuna:us:5999788838",
+    "adzuna:us:5999600918",
+    "adzuna:us:5999562186",
+    "adzuna:us:5999513856",
+    "adzuna:us:5999513655",
+    "adzuna:us:5999502062",
+    "adzuna:us:5999404495",
+    "adzuna:us:5999307225",
+    "adzuna:us:5999304862",
+    "adzuna:us:5999301325",
+    "adzuna:us:5999300734",
+    "adzuna:us:5999277402",
+    "adzuna:us:5999271704",
+    "adzuna:us:5999249878",
+    "adzuna:us:5999249902",
+    "adzuna:us:5999249844",
+    "adzuna:us:5999249778"
+  ],
+  "assessed_posting_ids": [
+    "adzuna:us:5999249778",
+    "adzuna:us:5999249844",
+    "adzuna:us:5999249878",
+    "adzuna:us:5999249902",
+    "adzuna:us:5999271704",
+    "adzuna:us:5999277402",
+    "adzuna:us:5999300734",
+    "adzuna:us:5999301325",
+    "adzuna:us:5999304862",
+    "adzuna:us:5999307225",
+    "adzuna:us:5999404495",
+    "adzuna:us:5999502062",
+    "adzuna:us:5999513655",
+    "adzuna:us:5999513856",
+    "adzuna:us:5999562186",
+    "adzuna:us:5999600918",
+    "adzuna:us:5999788838",
+    "adzuna:us:5999796657",
+    "adzuna:us:5999831552",
+    "adzuna:us:5999904180",
+    "adzuna:us:5999904757",
+    "adzuna:us:5999905957",
+    "adzuna:us:5999906028",
+    "adzuna:us:5999906379",
+    "adzuna:us:5999906400",
+    "adzuna:us:5999906419",
+    "adzuna:us:5999907917",
+    "adzuna:us:5999908051",
+    "adzuna:us:5999909352",
+    "adzuna:us:5999915980",
+    "adzuna:us:5999916071",
+    "adzuna:us:5999916860",
+    "adzuna:us:5999917527",
+    "adzuna:us:5999925920",
+    "adzuna:us:5999925945",
+    "adzuna:us:5999928273",
+    "adzuna:us:5999928531",
+    "adzuna:us:5999928559",
+    "adzuna:us:5999928568",
+    "adzuna:us:5999928581",
+    "adzuna:us:5999928600",
+    "adzuna:us:5999928631",
+    "adzuna:us:5999928650",
+    "adzuna:us:5999928693",
+    "adzuna:us:5999928716",
+    "adzuna:us:5999928718",
+    "adzuna:us:5999928832",
+    "adzuna:us:6000257118",
+    "adzuna:us:6000301951",
+    "adzuna:us:6000390895",
+    "adzuna:us:6000390924",
+    "adzuna:us:6000419038",
+    "adzuna:us:6000450672",
+    "adzuna:us:6000452337",
+    "adzuna:us:6000584599",
+    "adzuna:us:6000585309",
+    "adzuna:us:6000602897",
+    "adzuna:us:6000646528",
+    "adzuna:us:6000673483",
+    "adzuna:us:6000820508",
+    "adzuna:us:6000887414",
+    "adzuna:us:6000935031",
+    "adzuna:us:6000949844",
+    "adzuna:us:6000955552",
+    "adzuna:us:6000995570",
+    "adzuna:us:6001012042",
+    "adzuna:us:6001092841",
+    "adzuna:us:6001107402",
+    "adzuna:us:6001140569",
+    "adzuna:us:6001190820",
+    "adzuna:us:6001194900",
+    "adzuna:us:6001209512",
+    "adzuna:us:6001292734",
+    "adzuna:us:6001300615",
+    "adzuna:us:6001303317",
+    "adzuna:us:6001336288",
+    "adzuna:us:6001338468",
+    "adzuna:us:6001348160",
+    "adzuna:us:6001359358",
+    "adzuna:us:6001369707",
+    "adzuna:us:6001369924",
+    "adzuna:us:6001419201",
+    "adzuna:us:6001423456",
+    "adzuna:us:6001430944",
+    "adzuna:us:6001430962",
+    "adzuna:us:6001431617",
+    "adzuna:us:6001431974",
+    "adzuna:us:6001433224",
+    "adzuna:us:6001433401",
+    "adzuna:us:6001439415",
+    "adzuna:us:6001439808",
+    "adzuna:us:6001439824",
+    "adzuna:us:6001443450",
+    "adzuna:us:6001443611",
+    "adzuna:us:6001443778",
+    "adzuna:us:6001446277",
+    "adzuna:us:6001449624",
+    "adzuna:us:6001449679",
+    "adzuna:us:6001449695",
+    "adzuna:us:6001449718",
+    "adzuna:us:6001449759",
+    "adzuna:us:6001449943",
+    "adzuna:us:6001449944",
+    "adzuna:us:6002043567",
+    "adzuna:us:6002128789",
+    "adzuna:us:6002207524",
+    "adzuna:us:6002238844",
+    "adzuna:us:6002256577",
+    "adzuna:us:6002285511",
+    "adzuna:us:6002285769",
+    "adzuna:us:6002288583",
+    "adzuna:us:6002289368",
+    "adzuna:us:6002289403",
+    "adzuna:us:6002350218",
+    "adzuna:us:6002427581",
+    "adzuna:us:6002441544",
+    "adzuna:us:6002442083",
+    "adzuna:us:6002442323",
+    "adzuna:us:6002442338",
+    "adzuna:us:6002442420",
+    "adzuna:us:6002442906",
+    "adzuna:us:6002442977",
+    "adzuna:us:6002443309",
+    "adzuna:us:6002443676",
+    "adzuna:us:6002449479",
+    "adzuna:us:6002467849",
+    "adzuna:us:6002489461",
+    "adzuna:us:6002496191",
+    "adzuna:us:6002496828",
+    "adzuna:us:6002497719",
+    "adzuna:us:6002532627",
+    "adzuna:us:6002542882",
+    "adzuna:us:6002609347",
+    "adzuna:us:6002637874",
+    "adzuna:us:6002654385",
+    "adzuna:us:6002705421",
+    "adzuna:us:6002705688",
+    "adzuna:us:6002707984",
+    "adzuna:us:6002708023",
+    "adzuna:us:6002708042",
+    "adzuna:us:6002708624",
+    "adzuna:us:6002709028",
+    "adzuna:us:6002709254",
+    "adzuna:us:6002711555",
+    "adzuna:us:6002718407",
+    "adzuna:us:6002718464",
+    "adzuna:us:6002718465",
+    "adzuna:us:6002718582",
+    "adzuna:us:6002718616",
+    "adzuna:us:6002718685"
+  ],
+  "clarification": [
+    {
+      "question": "What specific type of engineering role are you hiring for, such as Software, Mechanical, or Civil?",
+      "answer": "Software Engineer, based in Austin, Texas"
+    }
+  ],
+  "search_attempts": [
+    {
+      "number": 1,
+      "reason": "Initial search scope",
+      "plan": {
+        "titles": [
+          "Software Engineer",
+          "Software Developer",
+          "Software Development Engineer"
+        ],
+        "locations": [
+          {
+            "country": "us",
+            "location": "Austin, Texas"
+          }
+        ],
+        "lookback_days": 30,
+        "target_postings": 80
+      },
+      "from_date": "2026-11-14",
+      "to_date": "2026-12-13",
+      "queries": [
+        {
+          "title": "Software Engineer",
+          "location": {
+            "country": "us",
+            "location": "Austin, Texas"
+          },
+          "page": 1,
+          "api_total": 1088,
+          "raw_count": 50,
+          "error": null,
+          "error_code": null,
+          "http_attempts": 1,
+          "cached": false,
+          "fetched_at": "2026-12-13T19:46:35.648290Z"
+        },
+        {
+          "title": "Software Engineer",
+          "location": {
+            "country": "us",
+            "location": "Austin, Texas"
+          },
+          "page": 2,
+          "api_total": 1088,
+          "raw_count": 50,
+          "error": null,
+          "error_code": null,
+          "http_attempts": 1,
+          "cached": false,
+          "fetched_at": "2026-12-13T19:46:56.189133Z"
+        },
+        {
+          "title": "Software Engineer",
+          "location": {
+            "country": "us",
+            "location": "Austin, Texas"
+          },
+          "page": 3,
+          "api_total": 1088,
+          "raw_count": 50,
+          "error": null,
+          "error_code": null,
+          "http_attempts": 1,
+          "cached": false,
+          "fetched_at": "2026-12-13T19:47:05.681925Z"
+        }
+      ],
+      "raw_count": 150,
+      "rejected_count": 0,
+      "duplicate_count": 0
+    }
+  ],
+  "assumptions": [
+    "Dates use UTC and the search window includes both endpoints.",
+    "Annual equivalents use 2,080 hours or 12 months. Amounts are grouped by currency and salary source without currency conversion.",
+    "Adzuna salary bounds without an explicit period use the annual API convention. A missing currency uses the searched market’s currency.",
+    "Adzuna flags identify estimated pay. Employer-disclosed means the provider labels the bounds as non-predicted."
+  ],
+  "limitations": [
+    "Coverage reflects Adzuna’s returned pages and approved search scope. Provider totals overlap across queries.",
+    "Skills are based on available posting excerpts. A missing skill in an excerpt does not establish absence."
+  ],
+  "run_notes": [
+    "Search plan approved.",
+    "Posting assessment stopped. Gemini could not serve this request. Retry this run when capacity returns. (HTTP 503 UNAVAILABLE)",
+    "Batch analysis: 13 completed, 1 failed after retries."
+  ],
+  "api_usage": {
+    "local_requests_reserved": 32,
+    "run_requests_reserved": 3,
+    "run_limit": 5,
+    "local_limit": 32,
+    "local_remaining": 0,
+    "interview_reserve": 8
+  }
+}
