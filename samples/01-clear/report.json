@@ -1,0 +1,1745 @@
+{
+  "schema_version": "1.0",
+  "thread_id": "a88f119b-c004-4e10-a644-011f6cb324a0",
+  "generated_at": "2026-12-13T19:56:13.450696Z",
+  "as_of": "2026-12-13",
+  "status": "completed",
+  "source": "Adzuna",
+  "source_url": "https://www.adzuna.co.uk/",
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "preferences": ""
+  },
+  "executive_summary": "The search verified 27 unique relevant postings from 147 retrieved results.",
+  "demand": {
+    "retrieved": 147,
+    "unique_valid": 122,
+    "assessed": 122,
+    "relevant": 27,
+    "posted_in_last_7_days": 9,
+    "posted_in_last_30_days": 23,
+    "by_week": [
+      {
+        "name": "2026-10-12",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5931827287"
+        ]
+      },
+      {
+        "name": "2026-10-19",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:in:5940184262",
+          "adzuna:in:5939142370"
+        ]
+      },
+      {
+        "name": "2026-11-02",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5952701594"
+        ]
+      },
+      {
+        "name": "2026-11-16",
+        "count": 5,
+        "evidence_ids": [
+          "adzuna:in:5974797440",
+          "adzuna:in:5973688205",
+          "adzuna:in:5974351528",
+          "adzuna:in:5969568913",
+          "adzuna:in:5970565507"
+        ]
+      },
+      {
+        "name": "2026-11-23",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5981754922"
+        ]
+      },
+      {
+        "name": "2026-11-30",
+        "count": 8,
+        "evidence_ids": [
+          "adzuna:in:5990727962",
+          "adzuna:in:5988869388",
+          "adzuna:in:5988869390",
+          "adzuna:in:5988869393",
+          "adzuna:in:5989225523",
+          "adzuna:in:5987239980",
+          "adzuna:in:5987239994",
+          "adzuna:in:5985668066"
+        ]
+      },
+      {
+        "name": "2026-12-07",
+        "count": 9,
+        "evidence_ids": [
+          "adzuna:in:6002220974",
+          "adzuna:in:6000804540",
+          "adzuna:in:6000805227",
+          "adzuna:in:6001429083",
+          "adzuna:in:5996767200",
+          "adzuna:in:5997996462",
+          "adzuna:in:5998138358",
+          "adzuna:in:5994272064",
+          "adzuna:in:5994826359"
+        ]
+      }
+    ],
+    "employers": [
+      {
+        "name": "Eurofins GSC IT DC",
+        "count": 4,
+        "evidence_ids": [
+          "adzuna:in:5988869388",
+          "adzuna:in:5988869390",
+          "adzuna:in:5988869393",
+          "adzuna:in:5969568913"
+        ]
+      },
+      {
+        "name": "ascendion",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:in:5987239980",
+          "adzuna:in:5987239994"
+        ]
+      },
+      {
+        "name": "WESCO",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:in:5973688205",
+          "adzuna:in:5974351528"
+        ]
+      },
+      {
+        "name": "Amazon",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5974797440"
+        ]
+      },
+      {
+        "name": "Cross Border Talents",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5931827287"
+        ]
+      },
+      {
+        "name": "ExxonMobil",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5985668066"
+        ]
+      },
+      {
+        "name": "Fresenius Medical Care",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5952701594"
+        ]
+      },
+      {
+        "name": "Future Standard",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6001429083"
+        ]
+      },
+      {
+        "name": "Insight Global",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6000804540"
+        ]
+      },
+      {
+        "name": "Kyndryl",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6000805227"
+        ]
+      },
+      {
+        "name": "NetApp",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5990727962"
+        ]
+      },
+      {
+        "name": "Novo Nordisk",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5994826359"
+        ]
+      },
+      {
+        "name": "Scripbox",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5997996462"
+        ]
+      },
+      {
+        "name": "Sigmoid",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5970565507"
+        ]
+      },
+      {
+        "name": "Smiths Detection",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5996767200"
+        ]
+      },
+      {
+        "name": "State Street",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5998138358"
+        ]
+      },
+      {
+        "name": "Target",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6002220974"
+        ]
+      },
+      {
+        "name": "TE Connectivity",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5994272064"
+        ]
+      },
+      {
+        "name": "ThermoFisher Scientific",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5989225523"
+        ]
+      },
+      {
+        "name": "Victoria’s Secret & Co.",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5981754922"
+        ]
+      },
+      {
+        "name": "Vy Systems",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5939142370"
+        ]
+      },
+      {
+        "name": "YO AI Labs",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5940184262"
+        ]
+      }
+    ],
+    "unique_employers": 22,
+    "employer_known_count": 27,
+    "title_variations": [
+      {
+        "name": "Data Analyst",
+        "count": 4,
+        "evidence_ids": [
+          "adzuna:in:6002220974",
+          "adzuna:in:6000804540",
+          "adzuna:in:6000805227",
+          "adzuna:in:5987239980"
+        ]
+      },
+      {
+        "name": "Senior Data Analyst",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:in:5996767200",
+          "adzuna:in:5997996462",
+          "adzuna:in:5988869393"
+        ]
+      },
+      {
+        "name": "BI Analyst",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:in:5981754922",
+          "adzuna:in:5969568913"
+        ]
+      },
+      {
+        "name": "Manager - Reporting and Analytics",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:in:5973688205",
+          "adzuna:in:5974351528"
+        ]
+      },
+      {
+        "name": "Advanced Business Analyst I",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5994826359"
+        ]
+      },
+      {
+        "name": "AML/KYC Management Information (MI) & Reporting - Senior Associate",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5998138358"
+        ]
+      },
+      {
+        "name": "ANALYST DATA & INSIGHTS",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5994272064"
+        ]
+      },
+      {
+        "name": "BI/Data Analyst - Power Platform",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5988869388"
+        ]
+      },
+      {
+        "name": "Business Analyst",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5990727962"
+        ]
+      },
+      {
+        "name": "Business Analyst III",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5989225523"
+        ]
+      },
+      {
+        "name": "Manager Analytics",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5970565507"
+        ]
+      },
+      {
+        "name": "Marketing Data Analyst",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5931827287"
+        ]
+      },
+      {
+        "name": "Power BI",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5939142370"
+        ]
+      },
+      {
+        "name": "Power BI Consultant (Power Apps and Automate)",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5988869390"
+        ]
+      },
+      {
+        "name": "QNXT/Facets BI Developer (Power BI / Tableau US Healthcare Snowflake) - Immediate Joiner",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5987239994"
+        ]
+      },
+      {
+        "name": "Senior Analyst/Associate - Data Analyst",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6001429083"
+        ]
+      },
+      {
+        "name": "Senior IT Ops Analyst",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5940184262"
+        ]
+      },
+      {
+        "name": "Senior Specialist Data Analytics",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5952701594"
+        ]
+      },
+      {
+        "name": "Sr. Business Intel Engineer, Customer Shopping and Delivery Experience",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5974797440"
+        ]
+      },
+      {
+        "name": "Supply Chain - Advanced Analytics Advisor",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5985668066"
+        ]
+      }
+    ],
+    "confidence": "Medium"
+  },
+  "compensation": {
+    "disclosed_count": 2,
+    "disclosure_pct": 7.4,
+    "estimated_count": 0,
+    "unspecified_count": 0,
+    "normalized_count": 2,
+    "groups": [
+      {
+        "currency": "INR",
+        "kind": "Employer-disclosed",
+        "count": 2,
+        "observed_min": 100000.0,
+        "observed_max": 1800000.0,
+        "p25": 1000000.0,
+        "median": 1150000.0,
+        "p75": 1300000.0,
+        "recommended_band": null,
+        "incomplete_ranges": 0,
+        "evidence_ids": [
+          "adzuna:in:5997996462",
+          "adzuna:in:5939142370"
+        ],
+        "confidence": "Low"
+      }
+    ],
+    "confidence": "Low"
+  },
+  "skills": {
+    "coverage": 18,
+    "items": [
+      {
+        "name": "Business Intelligence",
+        "count": 5,
+        "evidence_ids": [
+          "adzuna:in:6002220974",
+          "adzuna:in:5988869388",
+          "adzuna:in:5988869390",
+          "adzuna:in:5988869393",
+          "adzuna:in:5974797440"
+        ],
+        "kind": "Technical",
+        "percentage": 18.5
+      },
+      {
+        "name": "Data Analytics",
+        "count": 4,
+        "evidence_ids": [
+          "adzuna:in:5988869388",
+          "adzuna:in:5988869390",
+          "adzuna:in:5988869393",
+          "adzuna:in:5940184262"
+        ],
+        "kind": "Technical",
+        "percentage": 14.8
+      },
+      {
+        "name": "Microsoft Power BI",
+        "count": 4,
+        "evidence_ids": [
+          "adzuna:in:5996767200",
+          "adzuna:in:5998138358",
+          "adzuna:in:5970565507",
+          "adzuna:in:5939142370"
+        ],
+        "kind": "Technical",
+        "percentage": 14.8
+      },
+      {
+        "name": "SQL",
+        "count": 3,
+        "evidence_ids": [
+          "adzuna:in:6000805227",
+          "adzuna:in:5996767200",
+          "adzuna:in:5987239994"
+        ],
+        "kind": "Technical",
+        "percentage": 11.1
+      },
+      {
+        "name": "Advanced Analytics",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:in:6002220974",
+          "adzuna:in:5952701594"
+        ],
+        "kind": "Technical",
+        "percentage": 7.4
+      },
+      {
+        "name": "data analysis",
+        "count": 2,
+        "evidence_ids": [
+          "adzuna:in:5998138358",
+          "adzuna:in:5939142370"
+        ],
+        "kind": "Technical",
+        "percentage": 7.4
+      },
+      {
+        "name": "advanced Excel",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5998138358"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "AI",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5994826359"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "analytics",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5994826359"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "building insightful dashboards",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5997996462"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "delivering actionable insights",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5997996462"
+        ],
+        "kind": "Professional",
+        "percentage": 3.7
+      },
+      {
+        "name": "developing data pipelines",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5997996462"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "Enterprise Reporting",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5990727962"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "Master Data Management",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5990727962"
+        ],
+        "kind": "Professional",
+        "percentage": 3.7
+      },
+      {
+        "name": "PySpark",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6000805227"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "Python",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6000805227"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "Reporting and Analytics",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5974351528"
+        ],
+        "kind": "Professional",
+        "percentage": 3.7
+      },
+      {
+        "name": "Risk Analytics",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6000805227"
+        ],
+        "kind": "Professional",
+        "percentage": 3.7
+      },
+      {
+        "name": "SAS",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:6000805227"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "Snowflake",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5987239994"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "statistical analysis",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5952701594"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      },
+      {
+        "name": "Tableau",
+        "count": 1,
+        "evidence_ids": [
+          "adzuna:in:5931827287"
+        ],
+        "kind": "Technical",
+        "percentage": 3.7
+      }
+    ],
+    "priority": [
+      "Business Intelligence"
+    ],
+    "confidence": "Low"
+  },
+  "recommendations": [
+    "Use the evidence explorer to validate title and requirement choices before publishing the job description.",
+    "Use a separate compensation benchmark before setting a salary band. The observed pay sample cannot support one."
+  ],
+  "outlook": {
+    "classification": "Competitive",
+    "explanation": "Use Competitive as a planning baseline because the sample is too limited for a stronger assessment.",
+    "confidence": "Low",
+    "evidence_ids": [
+      "adzuna:in:6002220974",
+      "adzuna:in:6000804540",
+      "adzuna:in:6000805227",
+      "adzuna:in:6001429083",
+      "adzuna:in:5996767200",
+      "adzuna:in:5997996462",
+      "adzuna:in:5998138358",
+      "adzuna:in:5994272064",
+      "adzuna:in:5994826359",
+      "adzuna:in:5990727962",
+      "adzuna:in:5988869388",
+      "adzuna:in:5988869390",
+      "adzuna:in:5988869393",
+      "adzuna:in:5989225523",
+      "adzuna:in:5987239980",
+      "adzuna:in:5987239994",
+      "adzuna:in:5985668066",
+      "adzuna:in:5981754922",
+      "adzuna:in:5974797440",
+      "adzuna:in:5973688205",
+      "adzuna:in:5974351528",
+      "adzuna:in:5969568913",
+      "adzuna:in:5970565507",
+      "adzuna:in:5952701594",
+      "adzuna:in:5940184262",
+      "adzuna:in:5939142370",
+      "adzuna:in:5931827287"
+    ],
+    "limitations": [
+      "Job adverts show hiring activity and advertised requirements. Candidate supply, applicant conversion, and time to fill require separate evidence."
+    ]
+  },
+  "overall_confidence": "Medium",
+  "evidence": [
+    {
+      "id": "adzuna:in:6002220974",
+      "title": "Data Analyst",
+      "employer": "Target",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/6002220974?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-13",
+      "relevance_quote": "Here you'll collaborate with business leaders to turn data into insights that drive strategic decisions. You'll be part of a fast-moving, high-impact environment focused on leveraging business intelligence and advanced analytics",
+      "skills": [
+        {
+          "name": "Advanced Analytics",
+          "kind": "Technical",
+          "quote": "leveraging business intelligence and advanced analytics to solve real-world problems"
+        },
+        {
+          "name": "Business Intelligence",
+          "kind": "Technical",
+          "quote": "leveraging business intelligence and advanced analytics"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:53:38.679761Z"
+    },
+    {
+      "id": "adzuna:in:6000804540",
+      "title": "Data Analyst",
+      "employer": "Insight Global",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Data Analyst",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:53:38.679761Z"
+    },
+    {
+      "id": "adzuna:in:6000805227",
+      "title": "Data Analyst",
+      "employer": "Kyndryl",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "The role involves analyzing large datasets, developing risk controls, supporting regulatory reporting, automating workflows, and generating actionable insights using SQL, PL/SQL, Python, SAS, PySpark, and cloud-based data platforms.",
+      "skills": [
+        {
+          "name": "SQL",
+          "kind": "Technical",
+          "quote": "using SQL, PL/SQL, Python, SAS, PySpark"
+        },
+        {
+          "name": "Python",
+          "kind": "Technical",
+          "quote": "using SQL, PL/SQL, Python, SAS, PySpark"
+        },
+        {
+          "name": "SAS",
+          "kind": "Technical",
+          "quote": "using SQL, PL/SQL, Python, SAS, PySpark"
+        },
+        {
+          "name": "PySpark",
+          "kind": "Technical",
+          "quote": "using SQL, PL/SQL, Python, SAS, PySpark"
+        },
+        {
+          "name": "Risk Analytics",
+          "kind": "Professional",
+          "quote": "expertise in Risk Analytics, Credit Risk, Data Analytics, and Automation"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:53:38.679761Z"
+    },
+    {
+      "id": "adzuna:in:6001429083",
+      "title": "Senior Analyst/Associate - Data Analyst",
+      "employer": "Future Standard",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/6001429083?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-12",
+      "relevance_quote": "Senior Analyst/Associate - Data Analyst",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:53:38.679761Z"
+    },
+    {
+      "id": "adzuna:in:5996767200",
+      "title": "Senior Data Analyst",
+      "employer": "Smiths Detection",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-10",
+      "relevance_quote": "The Senior Data Analyst is responsible for transforming complex data into actionable business insights, developing scalable reporting solutions",
+      "skills": [
+        {
+          "name": "SQL",
+          "kind": "Technical",
+          "quote": "The role requires expertise in SQL, Power BI, data modelling,analytics, and data engineering concepts."
+        },
+        {
+          "name": "Microsoft Power BI",
+          "kind": "Technical",
+          "quote": "Design, develop, and maintain enterprise-scale Power BI dashboards and reporting solutions."
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:53:38.679761Z"
+    },
+    {
+      "id": "adzuna:in:5997996462",
+      "title": "Senior Data Analyst",
+      "employer": "Scripbox",
+      "location": "Richmond Town, Bangalore",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-10",
+      "relevance_quote": "We are seeking a highly skilled and detail-oriented Senior Data Analyst with 5-8 years of experience to join our team in Bangalore.",
+      "skills": [
+        {
+          "name": "building insightful dashboards",
+          "kind": "Technical",
+          "quote": "building insightful dashboards"
+        },
+        {
+          "name": "delivering actionable insights",
+          "kind": "Professional",
+          "quote": "delivering actionable insights"
+        },
+        {
+          "name": "developing data pipelines",
+          "kind": "Technical",
+          "quote": "developing data pipelines"
+        }
+      ],
+      "salary": {
+        "currency": "INR",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 1100000.0,
+        "maximum": 1800000.0
+      },
+      "annual_minimum": 1100000.0,
+      "annual_maximum": 1800000.0,
+      "retrieved_at": "2026-12-13T19:53:38.679761Z"
+    },
+    {
+      "id": "adzuna:in:5998138358",
+      "title": "AML/KYC Management Information (MI) & Reporting - Senior Associate",
+      "employer": "State Street",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5998138358?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-10",
+      "relevance_quote": "support AML/KYC Management Information (MI), data analytics, dashboard development and reporting automation",
+      "skills": [
+        {
+          "name": "Microsoft Power BI",
+          "kind": "Technical",
+          "quote": "strong technical expertise in Power BI"
+        },
+        {
+          "name": "advanced Excel",
+          "kind": "Technical",
+          "quote": "advanced Excel"
+        },
+        {
+          "name": "data analysis",
+          "kind": "Technical",
+          "quote": "data analysis"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:53:38.679761Z"
+    },
+    {
+      "id": "adzuna:in:5994272064",
+      "title": "ANALYST DATA & INSIGHTS",
+      "employer": "TE Connectivity",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5994272064?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-08",
+      "relevance_quote": "ANALYST DATA & INSIGHTS Posting Start Date: 12/7/26 At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world.",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:56.873030Z"
+    },
+    {
+      "id": "adzuna:in:5994826359",
+      "title": "Advanced Business Analyst I",
+      "employer": "Novo Nordisk",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5994826359?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-08",
+      "relevance_quote": "As Business Analyst in Commercial AI & Data, you will turn business problems into clear requirements for AI and analytics products. You will identify use cases, map how work happens today and define what better looks like",
+      "skills": [
+        {
+          "name": "AI",
+          "kind": "Technical",
+          "quote": "turn business problems into clear requirements for AI and analytics products."
+        },
+        {
+          "name": "analytics",
+          "kind": "Technical",
+          "quote": "turn business problems into clear requirements for AI and analytics products."
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:44.777972Z"
+    },
+    {
+      "id": "adzuna:in:5990727962",
+      "title": "Business Analyst",
+      "employer": "NetApp",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5990727962?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-05",
+      "relevance_quote": "The Business Data Analyst will support Master Data Management (MDM) for the Product domain, ensuring accurate, complete, and timely product data",
+      "skills": [
+        {
+          "name": "Master Data Management",
+          "kind": "Professional",
+          "quote": "support Master Data Management (MDM) for the Product domain"
+        },
+        {
+          "name": "Enterprise Reporting",
+          "kind": "Technical",
+          "quote": "supporting enterprise reporting"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:44.777972Z"
+    },
+    {
+      "id": "adzuna:in:5988869388",
+      "title": "BI/Data Analyst - Power Platform",
+      "employer": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-04",
+      "relevance_quote": "BI/Data Analyst - Power Platform",
+      "skills": [
+        {
+          "name": "Business Intelligence",
+          "kind": "Technical",
+          "quote": "Business Intelligence"
+        },
+        {
+          "name": "Data Analytics",
+          "kind": "Technical",
+          "quote": "Data Analytics"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:55.664897Z"
+    },
+    {
+      "id": "adzuna:in:5988869390",
+      "title": "Power BI Consultant (Power Apps and Automate)",
+      "employer": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5988869390?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-04",
+      "relevance_quote": "Power BI Consultant (Power Apps and Automate)",
+      "skills": [
+        {
+          "name": "Business Intelligence",
+          "kind": "Technical",
+          "quote": "Business Intelligence"
+        },
+        {
+          "name": "Data Analytics",
+          "kind": "Technical",
+          "quote": "Data Analytics"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:55.664897Z"
+    },
+    {
+      "id": "adzuna:in:5988869393",
+      "title": "Senior Data Analyst",
+      "employer": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-04",
+      "relevance_quote": "Senior Data Analyst",
+      "skills": [
+        {
+          "name": "Data Analytics",
+          "kind": "Technical",
+          "quote": "Data Analytics"
+        },
+        {
+          "name": "Business Intelligence",
+          "kind": "Technical",
+          "quote": "Business Intelligence"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:55.664897Z"
+    },
+    {
+      "id": "adzuna:in:5989225523",
+      "title": "Business Analyst III",
+      "employer": "ThermoFisher Scientific",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5989225523?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-04",
+      "relevance_quote": "We are seeking an experienced Business Analyst to support and drive the regional Finance database/ data platform development, management, and related BI solutions.",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:44.777972Z"
+    },
+    {
+      "id": "adzuna:in:5987239980",
+      "title": "Data Analyst",
+      "employer": "ascendion",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-03",
+      "relevance_quote": "Data Analyst",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:44.777972Z"
+    },
+    {
+      "id": "adzuna:in:5987239994",
+      "title": "QNXT/Facets BI Developer (Power BI / Tableau US Healthcare Snowflake) - Immediate Joiner",
+      "employer": "ascendion",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5987239994?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-03",
+      "relevance_quote": "The role will focus on analysing, interpreting, and visualising healthcare and operational data to deliver actionable insights for business stakeholders.",
+      "skills": [
+        {
+          "name": "Snowflake",
+          "kind": "Technical",
+          "quote": "The ideal candidate will leverage Snowflake, SQL, and BI tools to create datasets, build dashboards"
+        },
+        {
+          "name": "SQL",
+          "kind": "Technical",
+          "quote": "The ideal candidate will leverage Snowflake, SQL, and BI tools to create datasets, build dashboards"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:58.705979Z"
+    },
+    {
+      "id": "adzuna:in:5985668066",
+      "title": "Supply Chain - Advanced Analytics Advisor",
+      "employer": "ExxonMobil",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5985668066?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-12-02",
+      "relevance_quote": "Supply Chain - Advanced Analytics Advisor",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:44.777972Z"
+    },
+    {
+      "id": "adzuna:in:5981754922",
+      "title": "BI Analyst",
+      "employer": "Victoria’s Secret & Co.",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5981754922?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-11-28",
+      "relevance_quote": "BI Analyst",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:58.705979Z"
+    },
+    {
+      "id": "adzuna:in:5974797440",
+      "title": "Sr. Business Intel Engineer, Customer Shopping and Delivery Experience",
+      "employer": "Amazon",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5974797440?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-11-22",
+      "relevance_quote": "Sr. Business Intelligence Engineer who develop solutions to optimize customer experience",
+      "skills": [
+        {
+          "name": "Business Intelligence",
+          "kind": "Technical",
+          "quote": "Sr. Business Intelligence Engineer"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:44.777972Z"
+    },
+    {
+      "id": "adzuna:in:5973688205",
+      "title": "Manager - Reporting and Analytics",
+      "employer": "WESCO",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5973688205?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-11-21",
+      "relevance_quote": "you will lead a team of developers and analysts to deliver consistent, accurate and actionable dashboards and reporting.",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:58.705979Z"
+    },
+    {
+      "id": "adzuna:in:5974351528",
+      "title": "Manager - Reporting and Analytics",
+      "employer": "Wesco",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5974351528?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-11-21",
+      "relevance_quote": "you will lead a team of developers and analysts to deliver consistent, accurate and actionable dashboards and reporting.",
+      "skills": [
+        {
+          "name": "Reporting and Analytics",
+          "kind": "Professional",
+          "quote": "Manager – Reporting and Analytics"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:58.705979Z"
+    },
+    {
+      "id": "adzuna:in:5969568913",
+      "title": "BI Analyst",
+      "employer": "Eurofins GSC IT DC",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5969568913?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-11-18",
+      "relevance_quote": "BI Analyst",
+      "skills": [],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:58.705979Z"
+    },
+    {
+      "id": "adzuna:in:5970565507",
+      "title": "Manager Analytics",
+      "employer": "Sigmoid",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5970565507?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-11-18",
+      "relevance_quote": "Manager Analytics – Power BI",
+      "skills": [
+        {
+          "name": "Microsoft Power BI",
+          "kind": "Technical",
+          "quote": "Manager Analytics – Power BI"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:58.705979Z"
+    },
+    {
+      "id": "adzuna:in:5952701594",
+      "title": "Senior Specialist Data Analytics",
+      "employer": "Fresenius Medical Care",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5952701594?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-11-04",
+      "relevance_quote": "Senior Specialist Data Analytics",
+      "skills": [
+        {
+          "name": "statistical analysis",
+          "kind": "Technical",
+          "quote": "Establishment of statistical analysis tools and methods"
+        },
+        {
+          "name": "advanced analytics",
+          "kind": "Technical",
+          "quote": "advanced analytics and research"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:55.664897Z"
+    },
+    {
+      "id": "adzuna:in:5940184262",
+      "title": "Senior IT Ops Analyst",
+      "employer": "YO AI Labs",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5940184262?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-10-24",
+      "relevance_quote": "This role leads data analytics, telemetry processing, and operational insights derived from digital workspace infrastructure and proprietary AIOps platforms.",
+      "skills": [
+        {
+          "name": "Data Analytics",
+          "kind": "Professional",
+          "quote": "This role leads data analytics, telemetry processing, and operational insights"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:58.705979Z"
+    },
+    {
+      "id": "adzuna:in:5939142370",
+      "title": "Power BI",
+      "employer": "Vy Systems",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5939142370?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-10-23",
+      "relevance_quote": "We are looking for a skilled Power BI / Power Platform Analyst with experience in data analysis, dashboard development, automation, and executive reporting.",
+      "skills": [
+        {
+          "name": "Microsoft Power BI",
+          "kind": "Technical",
+          "quote": "Develop interactive dashboards and reports using Power BI"
+        },
+        {
+          "name": "Data Analysis",
+          "kind": "Professional",
+          "quote": "experience in data analysis, dashboard development, automation"
+        }
+      ],
+      "salary": {
+        "currency": "INR",
+        "period": "annual",
+        "kind": "Employer-disclosed",
+        "minimum": 100000.0,
+        "maximum": 1600000.0
+      },
+      "annual_minimum": 100000.0,
+      "annual_maximum": 1600000.0,
+      "retrieved_at": "2026-12-13T19:54:58.705979Z"
+    },
+    {
+      "id": "adzuna:in:5931827287",
+      "title": "Marketing Data Analyst",
+      "employer": "Cross Border Talents",
+      "location": "Bangalore, Karnataka",
+      "country": "in",
+      "url": "https://www.adzuna.in/details/5931827287?utm_medium=api&utm_source=d90dc964",
+      "posted_at": "2026-10-17",
+      "relevance_quote": "We are looking for a Marketing Data Analyst to drive insights and reporting for our marketing teams.",
+      "skills": [
+        {
+          "name": "Tableau",
+          "kind": "Technical",
+          "quote": "Build and maintain Tableau dashboards"
+        }
+      ],
+      "salary": null,
+      "annual_minimum": null,
+      "annual_maximum": null,
+      "retrieved_at": "2026-12-13T19:54:56.873030Z"
+    }
+  ],
+  "valid_posting_ids": [
+    "adzuna:in:6002736586",
+    "adzuna:in:6002221089",
+    "adzuna:in:6002220974",
+    "adzuna:in:6002218969",
+    "adzuna:in:6002218516",
+    "adzuna:in:6002068587",
+    "adzuna:in:6002068519",
+    "adzuna:in:6001461608",
+    "adzuna:in:6001451866",
+    "adzuna:in:6001450010",
+    "adzuna:in:6001449747",
+    "adzuna:in:6001443804",
+    "adzuna:in:6001429083",
+    "adzuna:in:6000817528",
+    "adzuna:in:6000814523",
+    "adzuna:in:6000805333",
+    "adzuna:in:6000805227",
+    "adzuna:in:6000804540",
+    "adzuna:in:6000798398",
+    "adzuna:in:6000792623",
+    "adzuna:in:6000607373",
+    "adzuna:in:5999963941",
+    "adzuna:in:5999938052",
+    "adzuna:in:5999909269",
+    "adzuna:in:5999632139",
+    "adzuna:in:5999171090",
+    "adzuna:in:5999169974",
+    "adzuna:in:5999006242",
+    "adzuna:in:5998965560",
+    "adzuna:in:5998843087",
+    "adzuna:in:5998142741",
+    "adzuna:in:5998138358",
+    "adzuna:in:5998125029",
+    "adzuna:in:5998119922",
+    "adzuna:in:5998119869",
+    "adzuna:in:5998080541",
+    "adzuna:in:5997996462",
+    "adzuna:in:5997830362",
+    "adzuna:in:5997133004",
+    "adzuna:in:5997131709",
+    "adzuna:in:5996926719",
+    "adzuna:in:5996916470",
+    "adzuna:in:5996916287",
+    "adzuna:in:5996767200",
+    "adzuna:in:5996474925",
+    "adzuna:in:5996267978",
+    "adzuna:in:5996267859",
+    "adzuna:in:5996267281",
+    "adzuna:in:5996255177",
+    "adzuna:in:5995665882",
+    "adzuna:in:5994826359",
+    "adzuna:in:5992559654",
+    "adzuna:in:5992088765",
+    "adzuna:in:5991347491",
+    "adzuna:in:5990729081",
+    "adzuna:in:5990727962",
+    "adzuna:in:5990725273",
+    "adzuna:in:5990725336",
+    "adzuna:in:5990725079",
+    "adzuna:in:5989812648",
+    "adzuna:in:5989807319",
+    "adzuna:in:5989800853",
+    "adzuna:in:5989549926",
+    "adzuna:in:5989225523",
+    "adzuna:in:5987239980",
+    "adzuna:in:5986169743",
+    "adzuna:in:5985833691",
+    "adzuna:in:5985668066",
+    "adzuna:in:5983568755",
+    "adzuna:in:5981945263",
+    "adzuna:in:5981944934",
+    "adzuna:in:5980745145",
+    "adzuna:in:5978645684",
+    "adzuna:in:5974797440",
+    "adzuna:in:5972593379",
+    "adzuna:in:5971227393",
+    "adzuna:in:5971227025",
+    "adzuna:in:5970266385",
+    "adzuna:in:5969969049",
+    "adzuna:in:5969969050",
+    "adzuna:in:5969966580",
+    "adzuna:in:5969966402",
+    "adzuna:in:5995666742",
+    "adzuna:in:5988869390",
+    "adzuna:in:5988869388",
+    "adzuna:in:5988869392",
+    "adzuna:in:5988869393",
+    "adzuna:in:5988869389",
+    "adzuna:in:5988869391",
+    "adzuna:in:5953667592",
+    "adzuna:in:5952701594",
+    "adzuna:in:5947087923",
+    "adzuna:in:5946610506",
+    "adzuna:in:5994272064",
+    "adzuna:in:5987836007",
+    "adzuna:in:5962706753",
+    "adzuna:in:5961577122",
+    "adzuna:in:5931827287",
+    "adzuna:in:6000794020",
+    "adzuna:in:5996026969",
+    "adzuna:in:5994548701",
+    "adzuna:in:5994082000",
+    "adzuna:in:5989790458",
+    "adzuna:in:5989550007",
+    "adzuna:in:5988184106",
+    "adzuna:in:5987835982",
+    "adzuna:in:5987239994",
+    "adzuna:in:5984060008",
+    "adzuna:in:5982726002",
+    "adzuna:in:5982606006",
+    "adzuna:in:5981921956",
+    "adzuna:in:5981754922",
+    "adzuna:in:5978623909",
+    "adzuna:in:5975856566",
+    "adzuna:in:5974351528",
+    "adzuna:in:5974067219",
+    "adzuna:in:5973688205",
+    "adzuna:in:5970565507",
+    "adzuna:in:5970285569",
+    "adzuna:in:5969568913",
+    "adzuna:in:5940184262",
+    "adzuna:in:5939142370"
+  ],
+  "assessed_posting_ids": [
+    "adzuna:in:5931827287",
+    "adzuna:in:5939142370",
+    "adzuna:in:5940184262",
+    "adzuna:in:5946610506",
+    "adzuna:in:5947087923",
+    "adzuna:in:5952701594",
+    "adzuna:in:5953667592",
+    "adzuna:in:5961577122",
+    "adzuna:in:5962706753",
+    "adzuna:in:5969568913",
+    "adzuna:in:5969966402",
+    "adzuna:in:5969966580",
+    "adzuna:in:5969969049",
+    "adzuna:in:5969969050",
+    "adzuna:in:5970266385",
+    "adzuna:in:5970285569",
+    "adzuna:in:5970565507",
+    "adzuna:in:5971227025",
+    "adzuna:in:5971227393",
+    "adzuna:in:5972593379",
+    "adzuna:in:5973688205",
+    "adzuna:in:5974067219",
+    "adzuna:in:5974351528",
+    "adzuna:in:5974797440",
+    "adzuna:in:5975856566",
+    "adzuna:in:5978623909",
+    "adzuna:in:5978645684",
+    "adzuna:in:5980745145",
+    "adzuna:in:5981754922",
+    "adzuna:in:5981921956",
+    "adzuna:in:5981944934",
+    "adzuna:in:5981945263",
+    "adzuna:in:5982606006",
+    "adzuna:in:5982726002",
+    "adzuna:in:5983568755",
+    "adzuna:in:5984060008",
+    "adzuna:in:5985668066",
+    "adzuna:in:5985833691",
+    "adzuna:in:5986169743",
+    "adzuna:in:5987239980",
+    "adzuna:in:5987239994",
+    "adzuna:in:5987835982",
+    "adzuna:in:5987836007",
+    "adzuna:in:5988184106",
+    "adzuna:in:5988869388",
+    "adzuna:in:5988869389",
+    "adzuna:in:5988869390",
+    "adzuna:in:5988869391",
+    "adzuna:in:5988869392",
+    "adzuna:in:5988869393",
+    "adzuna:in:5989225523",
+    "adzuna:in:5989549926",
+    "adzuna:in:5989550007",
+    "adzuna:in:5989790458",
+    "adzuna:in:5989800853",
+    "adzuna:in:5989807319",
+    "adzuna:in:5989812648",
+    "adzuna:in:5990725079",
+    "adzuna:in:5990725273",
+    "adzuna:in:5990725336",
+    "adzuna:in:5990727962",
+    "adzuna:in:5990729081",
+    "adzuna:in:5991347491",
+    "adzuna:in:5992088765",
+    "adzuna:in:5992559654",
+    "adzuna:in:5994082000",
+    "adzuna:in:5994272064",
+    "adzuna:in:5994548701",
+    "adzuna:in:5994826359",
+    "adzuna:in:5995665882",
+    "adzuna:in:5995666742",
+    "adzuna:in:5996026969",
+    "adzuna:in:5996255177",
+    "adzuna:in:5996267281",
+    "adzuna:in:5996267859",
+    "adzuna:in:5996267978",
+    "adzuna:in:5996474925",
+    "adzuna:in:5996767200",
+    "adzuna:in:5996916287",
+    "adzuna:in:5996916470",
+    "adzuna:in:5996926719",
+    "adzuna:in:5997131709",
+    "adzuna:in:5997133004",
+    "adzuna:in:5997830362",
+    "adzuna:in:5997996462",
+    "adzuna:in:5998080541",
+    "adzuna:in:5998119869",
+    "adzuna:in:5998119922",
+    "adzuna:in:5998125029",
+    "adzuna:in:5998138358",
+    "adzuna:in:5998142741",
+    "adzuna:in:5998843087",
+    "adzuna:in:5998965560",
+    "adzuna:in:5999006242",
+    "adzuna:in:5999169974",
+    "adzuna:in:5999171090",
+    "adzuna:in:5999632139",
+    "adzuna:in:5999909269",
+    "adzuna:in:5999938052",
+    "adzuna:in:5999963941",
+    "adzuna:in:6000607373",
+    "adzuna:in:6000792623",
+    "adzuna:in:6000794020",
+    "adzuna:in:6000798398",
+    "adzuna:in:6000804540",
+    "adzuna:in:6000805227",
+    "adzuna:in:6000805333",
+    "adzuna:in:6000814523",
+    "adzuna:in:6000817528",
+    "adzuna:in:6001429083",
+    "adzuna:in:6001443804",
+    "adzuna:in:6001449747",
+    "adzuna:in:6001450010",
+    "adzuna:in:6001451866",
+    "adzuna:in:6001461608",
+    "adzuna:in:6002068519",
+    "adzuna:in:6002068587",
+    "adzuna:in:6002218516",
+    "adzuna:in:6002218969",
+    "adzuna:in:6002220974",
+    "adzuna:in:6002221089",
+    "adzuna:in:6002736586"
+  ],
+  "clarification": [],
+  "search_attempts": [
+    {
+      "number": 1,
+      "reason": "Initial search scope",
+      "plan": {
+        "titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist"
+        ],
+        "locations": [
+          {
+            "country": "in",
+            "location": "Bangalore"
+          }
+        ],
+        "lookback_days": 30,
+        "target_postings": 20
+      },
+      "from_date": "2026-11-14",
+      "to_date": "2026-12-13",
+      "queries": [
+        {
+          "title": "Data Analyst",
+          "location": {
+            "country": "in",
+            "location": "Bangalore"
+          },
+          "page": 1,
+          "api_total": 197,
+          "raw_count": 50,
+          "error": null,
+          "error_code": null,
+          "http_attempts": 1,
+          "cached": false,
+          "fetched_at": "2026-12-13T19:53:38.679761Z"
+        }
+      ],
+      "raw_count": 50,
+      "rejected_count": 0,
+      "duplicate_count": 1
+    },
+    {
+      "number": 2,
+      "reason": "I have broadened the title set to include closely related roles like Data Insights Analyst and BI Analyst while maintaining the 30-day lookback window in Bangalore to capture more relevant postings.",
+      "plan": {
+        "titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "BI Analyst"
+        ],
+        "locations": [
+          {
+            "country": "in",
+            "location": "Bangalore"
+          }
+        ],
+        "lookback_days": 30,
+        "target_postings": 20
+      },
+      "from_date": "2026-11-14",
+      "to_date": "2026-12-13",
+      "queries": [
+        {
+          "title": "Business Data Analyst",
+          "location": {
+            "country": "in",
+            "location": "Bangalore"
+          },
+          "page": 1,
+          "api_total": 54,
+          "raw_count": 50,
+          "error": null,
+          "error_code": null,
+          "http_attempts": 1,
+          "cached": false,
+          "fetched_at": "2026-12-13T19:54:44.777972Z"
+        }
+      ],
+      "raw_count": 50,
+      "rejected_count": 0,
+      "duplicate_count": 17
+    },
+    {
+      "number": 3,
+      "reason": "Retained the exact same set of titles as they accurately represent the occupation. Expanded the lookback days from 30 to 60 to capture more relevant postings while keeping the geography unchanged, as the initial yield of relevant postings was low.",
+      "plan": {
+        "titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "BI Analyst"
+        ],
+        "locations": [
+          {
+            "country": "in",
+            "location": "Bangalore"
+          }
+        ],
+        "lookback_days": 60,
+        "target_postings": 20
+      },
+      "from_date": "2026-10-15",
+      "to_date": "2026-12-13",
+      "queries": [
+        {
+          "title": "Data Analytics Specialist",
+          "location": {
+            "country": "in",
+            "location": "Bangalore"
+          },
+          "page": 1,
+          "api_total": 11,
+          "raw_count": 11,
+          "error": null,
+          "error_code": null,
+          "http_attempts": 1,
+          "cached": false,
+          "fetched_at": "2026-12-13T19:54:55.664897Z"
+        },
+        {
+          "title": "Data Insights Analyst",
+          "location": {
+            "country": "in",
+            "location": "Bangalore"
+          },
+          "page": 1,
+          "api_total": 6,
+          "raw_count": 6,
+          "error": null,
+          "error_code": null,
+          "http_attempts": 1,
+          "cached": false,
+          "fetched_at": "2026-12-13T19:54:56.873030Z"
+        },
+        {
+          "title": "BI Analyst",
+          "location": {
+            "country": "in",
+            "location": "Bangalore"
+          },
+          "page": 1,
+          "api_total": 30,
+          "raw_count": 30,
+          "error": null,
+          "error_code": null,
+          "http_attempts": 1,
+          "cached": false,
+          "fetched_at": "2026-12-13T19:54:58.705979Z"
+        }
+      ],
+      "raw_count": 47,
+      "rejected_count": 0,
+      "duplicate_count": 7
+    }
+  ],
+  "assumptions": [
+    "Dates use UTC and the search window includes both endpoints.",
+    "Annual equivalents use 2,080 hours or 12 months. Amounts are grouped by currency and salary source without currency conversion.",
+    "Adzuna salary bounds without an explicit period use the annual API convention. A missing currency uses the searched market’s currency.",
+    "Adzuna flags identify estimated pay. Employer-disclosed means the provider labels the bounds as non-predicted."
+  ],
+  "limitations": [
+    "Coverage reflects Adzuna’s returned pages and approved search scope. Provider totals overlap across queries.",
+    "Skills are based on available posting excerpts. A missing skill in an excerpt does not establish absence."
+  ],
+  "run_notes": [
+    "Search plan approved.",
+    "Posting assessment stopped. Batch included an unsupported relevance quote.",
+    "Batch analysis: 9 completed, 5 failed after retries."
+  ],
+  "api_usage": {
+    "local_requests_reserved": 37,
+    "run_requests_reserved": 5,
+    "run_limit": 5,
+    "local_limit": 47,
+    "local_remaining": 10,
+    "interview_reserve": 8
+  }
+}
