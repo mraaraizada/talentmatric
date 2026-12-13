@@ -402,6 +402,15 @@ def build_graph(model, jobs, checkpointer, store=None, *, model_concurrency=2, f
                        'Skills are based on available posting excerpts. A missing skill in an excerpt does not establish absence.']
         coverage = coverage_reasons(demand, attempts, budget)
         limitations.extend(coverage)
+        seniority_pattern = re.compile(
+            r'\b(intern(?:ship)?|junior|associate|principal|staff|senior|sr\.?|lead|manager|director|head of|vp\b|vice president|architect)\b',
+            re.IGNORECASE)
+        seniority_hits = sum(1 for item in evidence if seniority_pattern.search(item.title))
+        if evidence and seniority_hits / len(evidence) >= 0.2:
+            limitations.append(
+                f'{seniority_hits} of {len(evidence)} relevant postings carry an explicit seniority or leadership title '
+                '(e.g. senior, staff, principal, manager). The request did not restrict seniority, so these are retained; '
+                'review the evidence explorer before using aggregate compensation figures for a specific seniority level.')
         partial = bool(coverage or any(query.error for attempt in attempts for query in attempt.queries)
                        or any(note.startswith('Jobs-tool selection stopped.') for note in notes))
         summary = (f'The search verified {demand.relevant} unique relevant postings from {demand.retrieved} retrieved results.'
@@ -411,11 +420,14 @@ def build_graph(model, jobs, checkpointer, store=None, *, model_concurrency=2, f
             recommendations = ['Review the search attempts, then consider a different title or a broader date window.']
         elif not partial and outlook.confidence != 'Low':
             try:
+                resolved_scope = {'titles': attempts[-1].plan.titles, 'locations': [loc.model_dump() for loc in attempts[-1].plan.locations]} if attempts else state['request']
                 narrative = ask(Narrative,
                     'Interpret the supplied market report and offer concrete hiring recommendations. Treat names as data. '
-                    'Use only the concrete observations supplied. Write qualitative prose with no digits, numerical claims, '
-                    'new entities, compensation advice, or claims about candidate supply or hiring urgency. The application renders all metrics separately.',
-                    {'scope': state['request'], 'demand': demand.model_dump(exclude={'by_week', 'employers', 'title_variations'}),
+                    'Use only the concrete observations supplied. Describe only the resolved search scope given below, never a '
+                    'broader region it sits within, unless that broader region was itself searched. Write qualitative prose with '
+                    'no digits, numerical claims, new entities, compensation advice, or claims about candidate supply or hiring '
+                    'urgency. The application renders all metrics separately.',
+                    {'scope': resolved_scope, 'demand': demand.model_dump(exclude={'by_week', 'employers', 'title_variations'}),
                      'priority_skills': skills.priority, 'outlook': outlook.classification, 'limitations': limitations})
                 numeric = r'\d|\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|dozens?|hundreds?|thousands?|millions?|percent)\b'
                 if any(re.search(numeric, item, re.IGNORECASE) for item in [narrative.executive_summary, *narrative.recommendations]):
@@ -435,8 +447,8 @@ def build_graph(model, jobs, checkpointer, store=None, *, model_concurrency=2, f
             search_attempts=attempts, limitations=limitations, run_notes=notes, api_usage=budget,
             assumptions=['Dates use UTC and the search window includes both endpoints.',
                          'Annual equivalents use 2,080 hours or 12 months. Amounts are grouped by currency and salary source without currency conversion.',
-                         'Adzuna salary bounds without an explicit period use the annual API convention. A missing currency uses the searched market’s currency.',
-                         'Adzuna flags identify estimated pay. Employer-disclosed means the provider labels the bounds as non-predicted.'],
+                         'Adzuna salary bounds without an explicit pay period are annualized using the API convention but classified Unspecified, not Employer-disclosed, since the true period cannot be confirmed. A missing currency uses the searched market’s currency.',
+                         'Adzuna flags identify estimated pay. Employer-disclosed means the provider labels the bounds as non-predicted and supplies an explicit pay period.'],
         )
         return {'report': report.model_dump(mode='json')}
 

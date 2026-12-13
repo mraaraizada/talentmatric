@@ -185,13 +185,14 @@ Retrieved 150, with 0 invalid results and 0 duplicates before relevance assessme
 
 - Dates use UTC and the search window includes both endpoints.
 - Annual equivalents use 2,080 hours or 12 months. Amounts are grouped by currency and salary source without currency conversion.
-- Adzuna salary bounds without an explicit period use the annual API convention. A missing currency uses the searched market’s currency.
-- Adzuna flags identify estimated pay. Employer-disclosed means the provider labels the bounds as non-predicted.
+- Adzuna salary bounds without an explicit pay period are annualized using the API convention but classified Unspecified, not Employer-disclosed, since the true period cannot be confirmed. A missing currency uses the searched market’s currency.
+- Adzuna flags identify estimated pay. Employer-disclosed means the provider labels the bounds as non-predicted and supplies an explicit pay period.
 
 ## Limitations
 
 - Coverage reflects Adzuna’s returned pages and approved search scope. Provider totals overlap across queries.
 - Skills are based on available posting excerpts. A missing skill in an excerpt does not establish absence.
+- 58 of 93 relevant postings carry an explicit seniority or leadership title (e.g. senior, staff, principal, manager). The request did not restrict seniority, so these are retained; review the evidence explorer before using aggregate compensation figures for a specific seniority level.
 
 ## Run notes
 
