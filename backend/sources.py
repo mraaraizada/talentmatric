@@ -66,8 +66,8 @@ def safe_link(value):
 
 
 def salary_from_ad(row, country):
-    period = row.get('salary_period') or row.get('salary_frequency')
-    period = 'annual' if not period else PERIODS.get(str(period).strip().lower())
+    raw_period = row.get('salary_period') or row.get('salary_frequency')
+    period = 'annual' if not raw_period else PERIODS.get(str(raw_period).strip().lower())
     currency = row.get('salary_currency') or CURRENCIES[country]
     predicted = str(row.get('salary_is_predicted')).lower()
     kind = {'0': 'Employer-disclosed', 'false': 'Employer-disclosed', '1': 'Estimated', 'true': 'Estimated'}
@@ -76,8 +76,12 @@ def salary_from_ad(row, country):
     bounds = [row.get('salary_min'), row.get('salary_max')]
     if any(type(bound) is bool for bound in bounds):
         return None
+    # Adzuna does not always supply a pay period. Annualizing a figure we had to guess the
+    # period for (rather than one Adzuna stated) is not trustworthy enough to count as a
+    # confident employer-disclosed observation, even when Adzuna's own prediction flag says so.
+    resolved_kind = kind.get(predicted, 'Unspecified') if raw_period else 'Unspecified'
     try:
-        return Salary(currency=currency.upper(), period=period, kind=kind.get(predicted, 'Unspecified'),
+        return Salary(currency=currency.upper(), period=period, kind=resolved_kind,
                       minimum=bounds[0], maximum=bounds[1])
     except ValidationError:
         return None

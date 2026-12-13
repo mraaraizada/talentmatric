@@ -1035,31 +1035,30 @@
     "confidence": "Medium"
   },
   "compensation": {
-    "disclosed_count": 27,
-    "disclosure_pct": 29.0,
+    "disclosed_count": 26,
+    "disclosure_pct": 28.0,
     "estimated_count": 66,
-    "unspecified_count": 0,
+    "unspecified_count": 1,
     "normalized_count": 93,
     "groups": [
       {
         "currency": "USD",
         "kind": "Employer-disclosed",
-        "count": 27,
-        "observed_min": 20800.0,
+        "count": 26,
+        "observed_min": 79200.0,
         "observed_max": 261600.0,
-        "p25": 148025.0,
-        "median": 169050.0,
-        "p75": 188000.0,
+        "p25": 152025.0,
+        "median": 171200.0,
+        "p75": 188500.0,
         "recommended_band": [
-          148025.0,
-          188000.0
+          152025.0,
+          188500.0
         ],
         "incomplete_ranges": 0,
         "evidence_ids": [
           "adzuna:us:6002285511",
           "adzuna:us:6002289403",
           "adzuna:us:6002350218",
-          "adzuna:us:6002637874",
           "adzuna:us:6000673483",
           "adzuna:us:6000935031",
           "adzuna:us:6000995570",
@@ -1164,6 +1163,22 @@
           "adzuna:us:6000584599",
           "adzuna:us:6000585309",
           "adzuna:us:6000602897"
+        ],
+        "confidence": "Low"
+      },
+      {
+        "currency": "USD",
+        "kind": "Unspecified",
+        "count": 1,
+        "observed_min": 20800.0,
+        "observed_max": 20800.0,
+        "p25": 20800.0,
+        "median": 20800.0,
+        "p75": 20800.0,
+        "recommended_band": null,
+        "incomplete_ranges": 0,
+        "evidence_ids": [
+          "adzuna:us:6002637874"
         ],
         "confidence": "Low"
       }
@@ -1838,7 +1853,7 @@
       "salary": {
         "currency": "USD",
         "period": "annual",
-        "kind": "Employer-disclosed",
+        "kind": "Unspecified",
         "minimum": 20800.0,
         "maximum": 20800.0
       },

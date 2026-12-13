@@ -68,18 +68,18 @@ The market analysis for engineering roles within Texas demonstrates a competitiv
 
 Annual equivalents · Confidence **Medium**
 
-- Employer-disclosed: 27 of 93 verified relevant postings (29%)
+- Employer-disclosed: 26 of 93 verified relevant postings (28%)
 - Estimated: 66
-- Unspecified source: 0
+- Unspecified source: 1
 - Annualized pay records: 93
 
 ### USD · Employer-disclosed
 
-- Observed range: USD 20,800.00 to USD 261,600.00
-- P25 / median / P75: USD 148,025.00 / USD 169,050.00 / USD 188,000.00
-- Samples: 27 (27 complete ranges for percentile calculations) · Medium confidence
-- Recommended band: USD 148,025.00 to USD 188,000.00
-- Evidence IDs: adzuna:us:6002285511, adzuna:us:6002289403, adzuna:us:6002350218, adzuna:us:6002637874, adzuna:us:6000673483, adzuna:us:6000935031, adzuna:us:6000995570, adzuna:us:6001012042, adzuna:us:6001140569, adzuna:us:6001190820, adzuna:us:6001300615, adzuna:us:6001303317, adzuna:us:6001338468, adzuna:us:6001359358, adzuna:us:6001423456, adzuna:us:6002043567, adzuna:us:5999249778, adzuna:us:5999249844, adzuna:us:5999249878, adzuna:us:5999249902, adzuna:us:5999277402, adzuna:us:5999301325, adzuna:us:5999404495, adzuna:us:5999502062, adzuna:us:5999562186, adzuna:us:5999796657, adzuna:us:6000450672
+- Observed range: USD 79,200.00 to USD 261,600.00
+- P25 / median / P75: USD 152,025.00 / USD 171,200.00 / USD 188,500.00
+- Samples: 26 (26 complete ranges for percentile calculations) · Medium confidence
+- Recommended band: USD 152,025.00 to USD 188,500.00
+- Evidence IDs: adzuna:us:6002285511, adzuna:us:6002289403, adzuna:us:6002350218, adzuna:us:6000673483, adzuna:us:6000935031, adzuna:us:6000995570, adzuna:us:6001012042, adzuna:us:6001140569, adzuna:us:6001190820, adzuna:us:6001300615, adzuna:us:6001303317, adzuna:us:6001338468, adzuna:us:6001359358, adzuna:us:6001423456, adzuna:us:6002043567, adzuna:us:5999249778, adzuna:us:5999249844, adzuna:us:5999249878, adzuna:us:5999249902, adzuna:us:5999277402, adzuna:us:5999301325, adzuna:us:5999404495, adzuna:us:5999502062, adzuna:us:5999562186, adzuna:us:5999796657, adzuna:us:6000450672
 
 ### USD · Estimated
 
@@ -90,6 +90,14 @@ Annual equivalents · Confidence **Medium**
 - Evidence IDs: adzuna:us:6002289368, adzuna:us:6002442083, adzuna:us:6002442338, adzuna:us:6002442420, adzuna:us:6002443309, adzuna:us:6002497719, adzuna:us:6002542882, adzuna:us:6002709028, adzuna:us:6002709254, adzuna:us:6002718407, adzuna:us:6002718465, adzuna:us:6002718582, adzuna:us:6002718616, adzuna:us:6002718685, adzuna:us:6000646528, adzuna:us:6000887414, adzuna:us:6000949844, adzuna:us:6000955552, adzuna:us:6001092841, adzuna:us:6001194900, adzuna:us:6001209512, adzuna:us:6001430944, adzuna:us:6001430962, adzuna:us:6001433224, adzuna:us:6001439415, adzuna:us:6001443450, adzuna:us:6001443778, adzuna:us:6001449624, adzuna:us:6001449679, adzuna:us:6001449695, adzuna:us:6001449718, adzuna:us:6001449943, adzuna:us:6001449944, adzuna:us:5999304862, adzuna:us:5999307225, adzuna:us:5999513856, adzuna:us:5999600918, adzuna:us:5999904180, adzuna:us:5999905957, adzuna:us:5999906028, adzuna:us:5999906379, adzuna:us:5999906400, adzuna:us:5999906419, adzuna:us:5999907917, adzuna:us:5999908051, adzuna:us:5999915980, adzuna:us:5999916860, adzuna:us:5999925945, adzuna:us:5999928531, adzuna:us:5999928559, adzuna:us:5999928568, adzuna:us:5999928581, adzuna:us:5999928600, adzuna:us:5999928631, adzuna:us:5999928650, adzuna:us:5999928693, adzuna:us:5999928716, adzuna:us:5999928718, adzuna:us:5999928832, adzuna:us:6000301951, adzuna:us:6000390895, adzuna:us:6000390924, adzuna:us:6000452337, adzuna:us:6000584599, adzuna:us:6000585309, adzuna:us:6000602897
 
 [Adzuna Jobsworth](https://www.adzuna.co.uk/jobs/salary-predictor.html)
+
+### USD · Unspecified
+
+- Observed range: USD 20,800.00 to USD 20,800.00
+- P25 / median / P75: USD 20,800.00 / USD 20,800.00 / USD 20,800.00
+- Samples: 1 (1 complete ranges for percentile calculations) · Low confidence
+- Recommended band: Unavailable
+- Evidence IDs: adzuna:us:6002637874
 
 ## Skills
 
@@ -243,7 +251,7 @@ Retrieved 150, with 0 invalid results and 0 duplicates before relevance assessme
 - **Senior Backend Engineer** · Vay · Austin, Travis County · 2026-12-13 · adzuna:us:6002637874 · [Open posting](https://www.adzuna.com/details/6002637874?utm_medium=api&utm_source=d90dc964)
   - Relevance: Senior Backend Engineer Ever imagined saying, “I helped launch the future of transportation”?
   - Retrieved 2026-12-13T19:46:35.648290+00:00
-  - Annual pay: USD 20,800.00 to USD 20,800.00 · Employer-disclosed
+  - Annual pay: USD 20,800.00 to USD 20,800.00 · Unspecified
 - **Mobile Developer - Manager - Project, Lead Software Engineer II** · Deloitte · Tarrytown, Travis County · 2026-12-13 · adzuna:us:6002709028 · [Open posting](https://www.adzuna.com/details/6002709028?utm_medium=api&utm_source=d90dc964)
   - Relevance: Mobile Developer - Manager - Project, Lead Software Engineer II
   - Retrieved 2026-12-13T19:46:35.648290+00:00
