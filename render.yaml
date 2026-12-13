@@ -7,11 +7,11 @@ services:
     startCommand: "python -m backend.server --host 0.0.0.0 --port $PORT"
     envVars:
       - key: LLM_PROVIDER
-        value: gemini
+        value: groq
       - key: LLM_MODEL
-        value: gemini-3.5-flash-lite
+        value: openai/gpt-oss-120b
       - key: LLM_FALLBACK_MODEL
-        value: ""
+        value: openai/gpt-oss-20b
       - key: GROQ_API_KEY
         sync: false
       - key: GOOGLE_API_KEY
