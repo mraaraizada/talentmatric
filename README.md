@@ -103,4 +103,6 @@ The Python suite exercises normalization, deduplication, salary calculations, ev
 
 Build `dist/` before deployment. Run one backend process with a writable, persistent `TALENTMETRIC_DATA_DIR` for the checkpoint, workspace, and request ledger databases. For access beyond the local machine, use an HTTPS reverse proxy with authentication. Set `TALENTMETRIC_PUBLIC_ORIGIN` to the external origin and keep provider secrets in the server environment. The browser cookie identifies a workspace session. Access control for a shared deployment belongs at the reverse proxy. Confirm that the deployment matches your Adzuna account terms. [Adzuna API terms](https://developer.adzuna.com/docs/terms_of_service)
 
+`render.yaml` deploys the backend and built frontend together as one Render web service (the simpler, better-verified path). `vercel.json` optionally hosts the frontend alone on Vercel, proxied to a separately hosted backend. See [Deployment](docs/deploy.md) for setup steps and required environment variables for each.
+
 The reports describe their search scope, currency treatment, missing pay data, and provider coverage. Hiring outlook is a planning classification based on observed postings and requirements. Candidate supply and time to fill need separate data.

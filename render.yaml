@@ -1,0 +1,36 @@
+services:
+  - type: web
+    name: talentmetric
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt && npm install && npm run build"
+    startCommand: "python -m backend.server --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: LLM_PROVIDER
+        value: groq
+      - key: LLM_MODEL
+        value: openai/gpt-oss-120b
+      - key: LLM_FALLBACK_MODEL
+        value: openai/gpt-oss-20b
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: ADZUNA_APP_ID
+        sync: false
+      - key: ADZUNA_APP_KEY
+        sync: false
+      - key: ADZUNA_MAX_CALLS
+        value: "25"
+      - key: ADZUNA_MAX_CALLS_PER_RUN
+        value: "5"
+      - key: ADZUNA_INTERVIEW_RESERVE
+        value: "8"
+      - key: TALENTMETRIC_PUBLIC_ORIGIN
+        sync: false
+      - key: TALENTMETRIC_DATA_DIR
+        value: /var/data
+    disk:
+      name: talentmetric-data
+      mountPath: /var/data
+      sizeGB: 1
