@@ -17,9 +17,13 @@ flowchart TD
     F -->|New candidates| B[Parallel LangGraph Send batches]
     F -->|No new candidates| G[Assess coverage]
     B --> G
+    G -->|Unassessed postings remain, bounded rounds left| RA[Reassess: re-dispatch only unassessed postings]
+    RA --> B
     G -->|Insufficient and within budget| W[Broaden titles or date range]
     W --> S
     G -->|Target met or stop condition| R[Validate MarketBrief and export]
+    R -->|Still unassessed after stopping, status partial| RT[User-triggered Resume Analysis retry]
+    RT --> RA
     API <--> D[(Workspace SQLite)]
     A -. LangGraph checkpoints .-> K[(Checkpoint SQLite)]
     C -.-> K
@@ -41,6 +45,7 @@ flowchart TD
 | `postings`, `pending` | Deduplicated valid postings and the new postings to assess in this attempt |
 | `batches` | Assessed IDs, verified evidence, and per-posting exclusion reasons merged by an additive reducer across `Send` workers |
 | `notes`, `error`, `report` | Additive run notes, a safe failure message, and the validated final brief |
+| `reassess_rounds`, `model_retry`, `model_retry_count` | Bounded same-run reassess loop counter (capped at 4), and the cross-request retry handshake used by the Resume Analysis action |
 
 `SqliteSaver` saves the execution graph by `thread_id`. Clarification and plan review nodes call `interrupt()`. The API validates the payload and compares the interrupt ID before it queues `Command(resume={interrupt_id: response})` on the same thread. A stale response receives HTTP 409. The worker uses synchronous checkpoint durability. On a server restart, it requeues interrupted worker jobs and reconciles them against the latest checkpoint. A provider call in progress at the time of a crash may repeat. [LangGraph interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts) · [Checkpoint savers](https://reference.langchain.com/python/langgraph/checkpoints)
 
@@ -50,7 +55,8 @@ flowchart TD
 
 - The model chooses from available title and location combinations through `bind_tools()` and the LangChain `search_jobs` tool. The tool maps allowed choices to Adzuna and controls page numbers and query parameters.
 - Searches use up to three attempts, 12 page selections per attempt, 50 results per page, and 650 unique valid postings per run. The persistent ledger applies the stricter configured global and run allowances before HTTP dispatch. Broadening preserves the geographic scope and stops when the budget is exhausted. The report records each scope, provider count, fetch time, and local budget snapshot.
-- The agent caps each posting excerpt at 2,600 characters and dispatches up to 20 postings or approximately 24,000 serialized characters per batch. Malformed replies can trigger a smaller-pass attempt. Native Gemini calls share a configurable concurrency limit of two by default. Quota, access, and connection failures stop repeated model calls during a short cooldown.
+- The agent caps each posting excerpt at 2,600 characters and dispatches up to 20 postings or approximately 24,000 serialized characters per batch. Each batch assessment call retries up to three times, honoring the provider's `Retry-After` value up to 40 seconds. Malformed replies and unretryable failures trigger a smaller-pass attempt and record an explicit per-batch `completed`/`failed` status. Model calls (Gemini or Groq, selected by `LLM_PROVIDER`) share a configurable concurrency limit of two by default. Quota, access, and connection failures stop repeated model calls during a short, provider-reported cooldown.
+- If postings remain unassessed after a batch failure, `assess_coverage` routes to a bounded `reassess` loop (up to four rounds) that re-dispatches only the still-unassessed postings, reusing already-fetched data with no new Adzuna calls. If the provider's cooldown is too long to wait out inside one request (or the loop's rounds are exhausted), the run finishes honestly as `status: partial` rather than hanging or fabricating coverage. A `partial` run with postings still unassessed exposes a `retry` action (the same "Retry request assessment" affordance used for early-stage failures); triggering it resumes the identical checkpointed thread at the `reassess` node, so completed work and already-fetched postings are never discarded and no new jobs-API search is issued.
 - Relevance uses the role's main duties with a supporting source quote. Skill quotes use the description and exclude role labels. The report counts each skill once per posting. Rows with missing, truncated, or unclear descriptions can reduce coverage.
 
 ## Metrics and confidence
