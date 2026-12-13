@@ -90,7 +90,8 @@ export function RunPanel({ run, loading, onResume, onRetry, busy, error, retry }
       {run.retry && <>
         {Date.parse(run.retry.available_at) > Date.now() && <p>Retry after <time dateTime={run.retry.available_at}>{new Date(run.retry.available_at).toLocaleString()}</time>.</p>}
         <div className="form-actions"><button type="button" className="button button-acid" disabled={busy} onClick={onRetry}>
-          {busy ? 'Retrying…' : run.retry.node === 'draft_plan' ? 'Retry search planning' : 'Retry request assessment'}
+          {busy ? 'Resuming…' : run.retry.node === 'draft_plan' ? 'Retry search planning'
+            : run.retry.node === 'reassess' ? 'Resume analysis' : 'Retry request assessment'}
         </button></div>
       </>}
       {run.report && <a className="button button-acid" href="#report">Open market brief <Icon name="down" size={19} /></a>}
