@@ -1,0 +1,9 @@
+backend/
+tests/
+scripts/
+samples/
+docs/
+requirements.txt
+.talentmetric/
+render.yaml
+*.sqlite3
