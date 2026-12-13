@@ -302,3 +302,71 @@ class GraphTests(unittest.TestCase):
         self.assertGreater(report['demand']['assessed'], 40)
         self.assertEqual(report['demand']['assessed'], report['demand']['relevant'])
         self.assertEqual(len(report['search_attempts']), 1)
+
+    def test_147_postings_with_intermittent_batch_failures_all_recovered(self):
+        # Reproduces the reported production scenario: 147 valid postings, several batches
+        # hitting a transient 429 on their first attempt. With in-call retries (attempts=3)
+        # plus bounded reassessment as a backstop, every posting must end up assessed.
+        class IntermittentModel(FixtureModel):
+            def __init__(self):
+                super().__init__()
+                self.first_attempt = set()
+
+            def reply(self, schema, data):
+                if schema is BatchJudgments:
+                    ids = frozenset(row['id'] for row in data['postings'])
+                    first_id = min(int(row['id'].rsplit(':', 1)[-1]) for row in data['postings'])
+                    if first_id % 40 < 20 and ids not in self.first_attempt:
+                        self.first_attempt.add(ids)
+                        error = RuntimeError('synthetic provider rate limit')
+                        error.code = 429
+                        error.headers = {'Retry-After': '1'}
+                        raise error
+                return super().reply(schema, data)
+
+        model, jobs = IntermittentModel(), FixtureJobs(147)
+        connection, graph = self.open_graph(model, jobs)
+        self.addCleanup(connection.close)
+        config = {'configurable': {'thread_id': 'scale-147'}}
+        report = graph.invoke(initial('scale-147', target=147, approval=False), config)['report']
+        self.assertGreater(len(model.first_attempt), 0)
+        self.assertEqual(report['demand']['assessed'], 147)
+        self.assertEqual(report['demand']['relevant'], 147)
+        self.assertEqual(report['status'], 'completed')
+        self.assertEqual(len(set(model.assessed)), 147)
+
+    def test_single_posting_is_assessed(self):
+        connection, graph = self.open_graph(FixtureModel(), FixtureJobs(1))
+        self.addCleanup(connection.close)
+        config = {'configurable': {'thread_id': 'single-posting'}}
+        report = graph.invoke(initial('single-posting', target=10, approval=False), config)['report']
+        self.assertEqual((report['demand']['assessed'], report['demand']['relevant']), (1, 1))
+
+    def test_boundary_of_201_postings_all_assessed(self):
+        connection, graph = self.open_graph(FixtureModel(), FixtureJobs(201))
+        self.addCleanup(connection.close)
+        config = {'configurable': {'thread_id': 'boundary-201'}}
+        report = graph.invoke(initial('boundary-201', target=201, approval=False), config)['report']
+        self.assertEqual((report['demand']['assessed'], report['demand']['relevant']), (201, 201))
+
+    def test_permanent_quota_exhaustion_preserves_partial_batch_results(self):
+        class HardQuotaModel(FixtureModel):
+            def reply(self, schema, data):
+                if schema is BatchJudgments:
+                    first_id = min(int(row['id'].rsplit(':', 1)[-1]) for row in data['postings'])
+                    if first_id >= 20:
+                        error = RuntimeError('synthetic permanent quota exhaustion')
+                        error.code = 429
+                        error.headers = {}
+                        error.response_json = {'error': {'details': [{'violations': [{'quotaId': 'PerDayPerProject', 'quotaValue': '0'}]}]}}
+                        raise error
+                return super().reply(schema, data)
+
+        model, jobs = HardQuotaModel(), FixtureJobs(60)
+        connection, graph = self.open_graph(model, jobs)
+        self.addCleanup(connection.close)
+        config = {'configurable': {'thread_id': 'hard-quota'}}
+        report = graph.invoke(initial('hard-quota', target=60, approval=False), config)['report']
+        self.assertEqual(report['demand']['assessed'], 20)
+        self.assertEqual(report['status'], 'partial')
+        self.assertTrue(any('could not be assessed' in item for item in report['limitations']))

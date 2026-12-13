@@ -13,7 +13,7 @@ from pydantic import ValidationError
 
 
 DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite'
-MAX_RETRY_WAIT = 8
+MAX_RETRY_WAIT = 40
 RETRYABLE = {'invalid_output', 'overload', 'timeout', 'transient'}
 CAN_FALL_BACK = {'overload', 'timeout', 'transient', 'unsupported_model'}
 LOG = logging.getLogger(__name__)
