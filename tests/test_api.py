@@ -137,6 +137,21 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(self.runner.store.interrupted_runs(), [identity])
         self.assertIsNotNone(self.runner.store.claim(identity))
 
+    def test_partial_run_with_unassessed_postings_offers_resume_analysis(self):
+        identity = self.create()
+        self.runner.store.progress(identity, 'analyse_batch', attempts=1, retrieved=120, assessed=40)
+        report = fixture_report(identity)
+        self.runner.store.finish(identity, 'partial', report=report.model_dump(mode='json'))
+        retry = self.request('GET', f'/api/runs/{identity}')[1]['retry']
+        self.assertEqual(retry, {'kind': 'model_retry', 'node': 'reassess', 'count': 0, 'available_at': None})
+        status, run = self.request('POST', f'/api/runs/{identity}/retry')
+        self.assertEqual((status, run['id'], run['status']), (202, identity, 'queued'))
+        self.assertEqual(self.runner.store.get(identity)['resume'], {'retry_node': 'reassess', 'retry_count': 1})
+        # A fully assessed run no longer offers a resume action.
+        self.runner.store.progress(identity, 'brief', attempts=1, retrieved=120, assessed=120)
+        self.runner.store.finish(identity, 'completed', report=report.model_dump(mode='json'))
+        self.assertIsNone(self.request('GET', f'/api/runs/{identity}')[1]['retry'])
+
     def test_both_exports_use_the_same_validated_report(self):
         identity = self.create()
         route = f'/api/runs/{identity}/report'

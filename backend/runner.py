@@ -189,13 +189,20 @@ class ResearchRunner:
             initial = None
             if resume and 'retry_node' in resume and snapshot.values.get('model_retry_count', 0) < resume['retry_count']:
                 node = resume['retry_node']
-                if (node not in ('assess', 'draft_plan') or not snapshot.values.get('error') or pending
-                        or snapshot.values.get('attempts') or snapshot.values.get('report')):
+                if node in ('assess', 'draft_plan'):
+                    invalid = not snapshot.values.get('error') or pending or snapshot.values.get('attempts') or snapshot.values.get('report')
+                elif node == 'reassess':
+                    invalid = pending or not snapshot.values.get('report') or not snapshot.values.get('postings')
+                else:
+                    invalid = True
+                if invalid:
                     self.store.finish(identity, 'failed', error='The saved run is no longer eligible for a model retry.')
                     return
                 preferences = {**snapshot.values['preferences'], 'require_approval': True}
-                initial = Command(goto=node, update={'error': None, 'model_retry': None, 'model_retry_count': resume['retry_count'],
-                                                     'preferences': preferences})
+                update = {'error': None, 'model_retry': None, 'model_retry_count': resume['retry_count'], 'preferences': preferences}
+                if node == 'reassess':
+                    update['reassess_rounds'] = 0
+                initial = Command(goto=node, update=update)
             elif not snapshot.values and not resume:
                 initial = {'thread_id': identity, 'as_of': run['created_at'][:10], 'request': run['request'],
                            'preferences': run['preferences']}
@@ -205,7 +212,7 @@ class ResearchRunner:
             if initial is not None or snapshot.next and not pending:
                 stages = {'assess': 'assess', 'clarify': 'clarification', 'draft_plan': 'draft_plan', 'approve': 'plan',
                           'search': 'search', 'analyse_batch': 'analyse_batch', 'assess_coverage': 'assess_coverage',
-                          'broaden': 'broaden', 'brief': 'brief'}
+                          'reassess': 'analyse_batch', 'broaden': 'broaden', 'brief': 'brief'}
                 stage = run['stage']
                 counts = {'attempts': run['attempts'], 'retrieved': run['retrieved'], 'assessed': run['assessed']}
                 if resume or snapshot.values:

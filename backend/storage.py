@@ -12,12 +12,16 @@ def timestamp():
 
 
 def model_retry_for(run):
+    if run['status'] == 'partial' and run['retrieved'] > run['assessed']:
+        if (pending := run['pending']) and pending.get('kind') == 'model_retry':
+            return pending if pending.get('node') == 'reassess' and 0 <= pending.get('count', 2) < 2 else None
+        return {'kind': 'model_retry', 'node': 'reassess', 'count': 0, 'available_at': None}
     if run['status'] != 'failed' or run['attempts'] or run['retrieved'] or run['assessed']:
         return None
     if (pending := run['pending']) and pending.get('kind') == 'model_retry':
         return pending if pending.get('node') in ('assess', 'draft_plan') and 0 <= pending.get('count', 2) < 2 else None
     for message, node in (('Search planning failed.', 'draft_plan'), ('Request assessment failed.', 'assess')):
-        if run['error'] == f'{message} Google Gemini is temporarily unavailable. Try again shortly.':
+        if run['error'] and run['error'].startswith(message):
             return {'kind': 'model_retry', 'node': node, 'count': 0, 'available_at': None}
     return None
 

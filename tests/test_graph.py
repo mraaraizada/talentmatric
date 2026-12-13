@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 from backend.models import BatchJudgments, Clarification, HiringRequest, Narrative, Preferences, QueryResult, ResumeRequest, SearchBroaden, SearchPlan
 from backend.runner import ResearchRunner, Settings
+from backend.storage import model_retry_for
 from tests.test_analytics import AS_OF, fixture_row
 from tests.support import temporary_workspace
 
@@ -193,6 +194,47 @@ class GraphTests(unittest.TestCase):
         self.assertLess(stages.index('assess_coverage'), stages.index('brief'))
         self.assertTrue(jobs.calls)
         self.assertEqual(runner.ledger.snapshot()['local_requests_reserved'], 0)
+
+    def test_resume_analysis_recovers_a_partial_run_without_a_new_search(self):
+        class RecoverableQuotaModel(FixtureModel):
+            blocked = True
+
+            def reply(self, schema, data):
+                if schema is BatchJudgments and self.blocked:
+                    first_id = min(int(row['id'].rsplit(':', 1)[-1]) for row in data['postings'])
+                    if first_id >= 20:
+                        error = RuntimeError('synthetic provider rate limit')
+                        error.code = 429
+                        error.headers = {'Retry-After': '1'}
+                        raise error
+                return super().reply(schema, data)
+
+        model, jobs = RecoverableQuotaModel(), FixtureJobs(60)
+        connection, graph = self.open_graph(model, jobs)
+        self.addCleanup(connection.close)
+        runner = ResearchRunner(Settings(self.path.parent), graph=graph)
+        self.addCleanup(runner.close)
+        store = runner.store
+        identity = store.create('fixture', HiringRequest(role='Data Analyst', location='Bangalore'),
+                                Preferences(require_approval=False, default_target=60))
+        with store.connection() as db:
+            db.execute('UPDATE runs SET created_at = ? WHERE id = ?', (AS_OF.isoformat(), identity))
+        with patch('backend.gemini.sleep'):
+            runner.execute(identity)
+        partial = store.get(identity)
+        self.assertEqual((partial['status'], partial['report']['demand']['assessed']), ('partial', 20))
+        self.assertEqual(model_retry_for(partial), {'kind': 'model_retry', 'node': 'reassess', 'count': 0, 'available_at': None})
+        searches = len(jobs.calls)
+
+        model.blocked = False
+        self.assertEqual(store.queue_model_retry(identity, 'fixture'), 'queued')
+        with patch('backend.gemini.sleep'):
+            runner.execute(identity)
+        recovered = store.get(identity)
+        self.assertEqual((recovered['status'], recovered['report']['demand']['assessed']), ('completed', 60))
+        self.assertEqual(recovered['report']['demand']['relevant'], 60)
+        self.assertIsNone(model_retry_for(recovered))
+        self.assertEqual(len(jobs.calls), searches)
 
     def test_broadening_uses_an_unsearched_title_before_repeating_a_widened_query(self):
         class BroaderFixtureModel(FixtureModel):
