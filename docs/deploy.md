@@ -12,7 +12,7 @@ Before the first deploy, set these secret environment variables (marked `sync: f
 - `ADZUNA_APP_ID`, `ADZUNA_APP_KEY`.
 - `TALENTMETRIC_PUBLIC_ORIGIN` — set this to the exact `https://<service>.onrender.com` URL Render assigns, **after** the first deploy. It protects state-changing API requests from cross-origin pages.
 
-The build installs Python and Node dependencies and runs `npm run build`; the start command binds to Render's `$PORT`. A small persistent disk is mounted at `/var/data` for the SQLite workspace/checkpoint/ledger databases, so research history and the Adzuna call budget survive restarts and redeploys.
+The build installs Python and Node dependencies and runs `npm run build`; the start command binds to Render's `$PORT`. Render's free plan does not support persistent disks, so `render.yaml` does not mount one; the SQLite workspace, checkpoint, and request-ledger databases live on the instance's local (ephemeral) disk at the default `TALENTMETRIC_DATA_DIR` (`.talentmetric`) and are lost on redeploy or when the free instance spins down from inactivity. This is a free-tier limitation, not an application defect. If you're on a paid Render plan, add a disk block back (for example, mount `/var/data` and set `TALENTMETRIC_DATA_DIR=/var/data`) to persist history and the Adzuna call budget across restarts.
 
 ## Vercel (optional: frontend only)
 

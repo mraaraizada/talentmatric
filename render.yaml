@@ -28,9 +28,3 @@ services:
         value: "8"
       - key: TALENTMETRIC_PUBLIC_ORIGIN
         sync: false
-      - key: TALENTMETRIC_DATA_DIR
-        value: /var/data
-    disk:
-      name: talentmetric-data
-      mountPath: /var/data
-      sizeGB: 1
