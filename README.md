@@ -5,6 +5,8 @@ Evidence-driven hiring intelligence.
 
 TalentMetric turns a role and location into a market brief grounded in live job postings. Open the React workspace to start research, review the agent’s search plan, trace metrics to supporting posts, and export the same validated brief as JSON or Markdown.
 
+![TalentMetric workspace](docs/assets/dashboard.png)
+
 ## Run locally
 
 You need Python 3.11 or later, Node.js 20 or later, an LLM provider key, and an Adzuna application ID and key. TalentMetric supports two interchangeable LLM providers through LangChain: Google Gemini (`ChatGoogleGenerativeAI`) and Groq (`ChatGroq`, OpenAI-compatible). Adzuna provides the job advertisements. [LangChain Gemini integration](https://docs.langchain.com/oss/python/integrations/chat/google_generative_ai) · [LangChain Groq integration](https://docs.langchain.com/oss/python/integrations/chat/groq) · [Adzuna search API](https://developer.adzuna.com/docs/search)
