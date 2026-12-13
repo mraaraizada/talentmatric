@@ -143,7 +143,8 @@ def model_failure(error, provider='Gemini', credential_name='GOOGLE_API_KEY'):
     if status == 429 or 'RESOURCE_EXHAUSTED' in codes or {
         'ModelRateLimitError', 'GoogleRateLimitError', 'RateLimitError',
     }.intersection(names) or 'rate_limit_exceeded' in codes:
-        hard_quota |= any(term in detail for term in ('daily quota', 'requests per day', 'limit: 0', 'spend cap', 'prepay balance'))
+        hard_quota |= any(term in detail for term in (
+            'daily quota', 'requests per day', 'tokens per day', '(tpd)', 'limit: 0', 'spend cap', 'prepay balance'))
         return failure(f'{provider} reached a project quota or rate limit. Check usage before retrying.', 'quota')
     if status == 403 or 'PERMISSION_DENIED' in codes or 'ModelPermissionDeniedError' in names or 'free tier is not available for this project' in detail:
         return failure(f'{provider} denied this project access. Check account access and model eligibility.', 'permission')
